@@ -1,10 +1,11 @@
-CREATE TABLE IF NOT EXISTS "books" (
+CREATE TABLE IF NOT EXISTS "book_info" (
 	"order"	INTEGER NOT NULL UNIQUE,
 	"title_short"	TEXT NOT NULL UNIQUE,
 	"title_full"	TEXT NOT NULL UNIQUE,
 	"abbreviation"	TEXT NOT NULL UNIQUE,
 	"category"	TEXT NOT NULL,
-	"otnt"	TEXT NOT NULL
+	"otnt"	TEXT NOT NULL,
+    "chapters" 
 );
 
 insert into books ('order', 'title_short', 'title_full', 'abbreviation', 'category', 'otnt') values (1, 'Genesis', 'The First Book of Moses Called Genesis', 'Gen.', 'Law', 'OT');

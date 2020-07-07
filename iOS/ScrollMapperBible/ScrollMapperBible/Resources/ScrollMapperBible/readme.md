@@ -2,7 +2,7 @@
 [Bible-sqlite.db](https://github.com/scrollmapper/bible_databases.git)
 
 # Addition
-The table "books" was added to database "bible-sqlite.db" with script "books.sql"
+The table "book_info" was added to database "bible-sqlite.db" with script "book_info.sql"
 | order | title_short | title_full | abbreviation | category | otnt |
 | ---:| --- | --- |:---:| --- |:---:|
 | 1 | Genesis | The First Book of Moses Called Genesis | Gen. | Law | OT |
