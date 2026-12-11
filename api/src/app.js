@@ -24,7 +24,8 @@ const limiter = rateLimit({
   legacyHeaders: false,
   message: { error: 'Too many requests, please try again later.' },
 });
-app.use(limiter);
+// On Lambda the in-memory limiter is per-container and useless; API Gateway throttling is used instead.
+if (!process.env.AWS_LAMBDA_FUNCTION_NAME) app.use(limiter);
 
 app.use('/api/v1', routes);
 

@@ -37,9 +37,10 @@ if (!connStr) {
 
 const pool = new Pool({
   ...parseConnStr(connStr),
-  max: 20,
+  // Lambda: one request per container, keep connections minimal (shared RDS)
+  max: parseInt(process.env.DB_POOL_MAX || (process.env.AWS_LAMBDA_FUNCTION_NAME ? '2' : '20'), 10),
   idleTimeoutMillis: 30000,
-  connectionTimeoutMillis: 2000,
+  connectionTimeoutMillis: process.env.AWS_LAMBDA_FUNCTION_NAME ? 8000 : 2000,
 });
 
 pool.on('error', (err) => {
