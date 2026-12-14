@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read the Bible — We Love Church</title>
+<link rel="canonical" href="https://bible.welove.church/">
+<meta name="description" content="Read the Bible in more than 110 translations, search it and follow cross-references.">
+<meta name="theme-color" content="#0d0d12">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://welove.church/"><img src="/assets/icon.svg" alt="We Love Church"><span>We Love Church</span></a>
+  <nav><a href="/" aria-current="page">Read</a><a href="/api/">API</a><a href="https://welove.church/tools/">Free tools</a></nav>
+</div></header>
+<main>
+  <div class="bar"><div class="wrap narrow">
+    <select class="field" id="translation" aria-label="Translation"></select>
+    <button class="field" id="pick" type="button">Choose a book</button>
+    <form id="search" role="search"><input class="field" id="q" type="search" minlength="2" placeholder="Search this translation" aria-label="Search this translation"></form>
+  </div></div>
+  <p class="wrap narrow muted" id="status" role="status">Loading…</p>
+  <article class="wrap narrow" id="reading" hidden>
+    <h1 class="ref" id="title"></h1>
+    <div id="text" dir="auto"></div>
+    <p class="licence" id="licence"></p>
+    <p class="licence"><a href="/terms/">Terms of use</a></p>
+  </article>
+  <div class="wrap narrow" id="results" hidden>
+    <h1 class="ref" id="found"></h1>
+    <ul class="list" id="hits"></ul>
+    <p><button class="solid" id="more" type="button">More results</button> <button id="back" type="button">Back to reading</button></p>
+  </div>
+  <nav class="wrap narrow pager" id="pager" aria-label="Chapters" hidden><button id="prev" type="button">← Previous</button><button id="next" type="button">Next →</button></nav>
+  <section class="wrap narrow" id="notes" hidden></section>
+</main>
+<dialog id="dialog">
+  <div class="dlg-head"><h2 id="dlg-title"></h2><button id="close" type="button" aria-label="Close">✕</button></div>
+  <div id="dlg-body"></div>
+</dialog>
+<script src="/assets/reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bible API reference — We Love Church</title>
+<meta name="description" content="A free JSON Bible API: more than 110 translations, full-text search and cross-references, from We Love Church.">
+<meta name="theme-color" content="#0d0d12">
+<link rel="canonical" href="https://bible.welove.church/api/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://welove.church/"><img src="/assets/icon.svg" alt="We Love Church"><span>We Love Church</span></a>
+  <nav><a href="/">Read</a><a href="/api/" aria-current="page">API</a><a href="https://welove.church/tools/">Free tools</a></nav>
+</div></header>
+<main>
+  <div class="hero"><div class="wrap">
+    <h1>The Bible, <span class="stroke">open to build with</span></h1>
+    <p>Read it here, or bring it into your own app. More than 110 translations, full-text search and cross-references over a simple JSON API. No key and no sign-up.</p>
+    <div class="actions">
+      <a class="pill primary" href="/">Open the reader</a>
+      <a class="pill" href="#endpoints">See the API</a>
+    </div>
+  </div></div>
+  <div class="wrap narrow">
+    <section>
+      <h2>Start here</h2>
+      <p>The base address is <code>https://bibleapi.welove.church/api/v1</code>. Every response is JSON, and browsers may call it from any site.</p>
+<pre>const res = await fetch("https://bibleapi.welove.church/api/v1/translations/BSB/books/John/chapters/3/verses/16");
+const verse = await res.json();
+console.log(verse.text);</pre>
+      <div class="try">
+        <input class="field" id="path" aria-label="API path" value="/translations/BSB/books/John/chapters/3/verses/16">
+        <button class="solid" id="go">Try it</button>
+      </div>
+      <pre id="out" hidden></pre>
+    </section>
+    <section id="endpoints">
+      <h2>Endpoints</h2>
+      <table>
+        <tr><td><code>/translations</code></td><td>Every translation</td></tr>
+        <tr><td><code>/translations/{code}</code></td><td>One translation</td></tr>
+        <tr><td><code>/translations/{code}/books</code></td><td>Its books</td></tr>
+        <tr><td><code>/translations/{code}/books/{book}</code></td><td>One book and its chapters</td></tr>
+        <tr><td><code>…/books/{book}/chapters/{chapter}</code></td><td>A whole chapter</td></tr>
+        <tr><td><code>…/chapters/{chapter}/verses/{verse}</code></td><td>One verse. Add <code>?to=18</code> for a range</td></tr>
+        <tr><td><code>/search?q=shepherd&amp;translation=BSB</code></td><td>Full-text search, with <code>book</code>, <code>chapter</code>, <code>page</code> and <code>limit</code></td></tr>
+        <tr><td><code>/cross-references/{book}/{chapter}/{verse}</code></td><td>Related passages</td></tr>
+        <tr><td><code>/health</code></td><td>Service check</td></tr>
+      </table>
+      <p class="muted"><code>{book}</code> is the book's number within that translation, or its name as <code>/books</code> returns it (for example <code>I Samuel</code>). Cross-references take English names with digits, such as <code>1 Samuel</code>.</p>
+    </section>
+    <section>
+      <h2>Fair use</h2>
+      <p>The service is free and shared, so cache what you can. One address may make 600 requests in five minutes, of which 100 may be searches. Past that you get status <code>429</code> until your rate drops.</p>
+      <p>Only openly licensed translations are served. <a href="/terms/">Terms of use</a>.</p>
+      <p>Each translation keeps its own licence. Many are public domain; some ask for credit or for changes to be shared alike. The reader shows the licence under every chapter. Check it before you republish a text.</p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">From <a href="https://welove.church/">We Love Church</a>. Texts collected by <a href="https://github.com/scrollmapper/bible_databases">Scrollmapper</a>. <a href="/terms/">Terms</a></div></footer>
+<script>
+  const path = document.getElementById("path"), out = document.getElementById("out");
+  async function run() {
+    out.hidden = false;
+    out.textContent = "Loading…";
+    try {
+      const res = await fetch("https://bibleapi.welove.church/api/v1/" + path.value.trim().replace(/^\/+/, ""));
+      out.textContent = res.status + "\n" + JSON.stringify(await res.json(), null, 2).slice(0, 4000);
+    } catch {
+      out.textContent = "The API did not answer. Try again shortly.";
+    }
+  }
+  document.getElementById("go").onclick = run;
+  path.onkeydown = (e) => { if (e.key === "Enter") run(); };
+</script>
+</body>
+</html>
