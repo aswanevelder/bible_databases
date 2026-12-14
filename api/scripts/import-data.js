@@ -27,6 +27,10 @@ const XREF_DIR = process.env.BIBLE_XREF_DIR
 
 const BATCH_SIZE = 500; // verses per INSERT batch
 
+// The JSON files carry no licence, so take it from what site/build-meta.py read from sources/.
+// A translation without one is not served by the API (see src/config/licences.js).
+const LICENCES = require('../../site/public/assets/translations.json');
+
 // --------------------------------------------------------------------------
 // Argument parsing
 // --------------------------------------------------------------------------
@@ -74,7 +78,7 @@ async function importTranslation(filePath) {
 
   // translation title is the first line of the "translation" string
   const title   = raw.translation || code;
-  const license = raw.license || null;
+  const license = raw.license || LICENCES[code]?.[1] || null;
 
   const client = await db.connect();
   try {
@@ -170,12 +174,6 @@ async function importCrossReferences() {
   for (const filePath of files) {
     const sql = fs.readFileSync(filePath, 'utf8');
 
-    // Extract INSERT statements only (skip CREATE TABLE / CREATE INDEX lines
-    // that are already handled by the migration)
-    const insertLines = sql
-      .split('\n')
-      .filter(l => l.trim().toUpperCase().startsWith('INSERT INTO CROSS_REFERENCES'));
-
     const client = await db.connect();
     try {
       await client.query('BEGIN');
@@ -189,12 +187,12 @@ async function importCrossReferences() {
       const toVEnds     = [];
       const votesArr    = [];
 
-      for (const line of insertLines) {
-        // Parse: INSERT INTO cross_references (...) VALUES ('Genesis', 1, 1, 'Proverbs', 8, 22, 22, 59);
-        const m = line.match(
-          /VALUES\s*\(\s*'([^']+)',\s*(\d+),\s*(\d+),\s*'([^']+)',\s*(\d+),\s*(\d+),\s*(\d+),\s*(\d+)\s*\)/i
-        );
-        if (!m) continue;
+      // Each statement puts VALUES on the line after INSERT, so match across the whole file:
+      // INSERT INTO cross_references (...)\n VALUES ('Genesis', 1, 1, 'Proverbs', 8, 22, 22, 59);
+      const rows = sql.matchAll(
+        /VALUES\s*\(\s*'([^']+)',\s*(\d+),\s*(\d+),\s*'([^']+)',\s*(\d+),\s*(\d+),\s*(\d+),\s*(-?\d+)\s*\)/gi
+      );
+      for (const m of rows) {
         fromBooks.push(m[1]);
         fromChaps.push(parseInt(m[2], 10));
         fromVerses.push(parseInt(m[3], 10));
@@ -205,7 +203,9 @@ async function importCrossReferences() {
         votesArr.push(parseInt(m[8], 10));
       }
 
-      if (fromBooks.length) {
+      if (!fromBooks.length) throw new Error('no rows parsed');
+
+      {
         await client.query(
           `INSERT INTO cross_references
              (from_book, from_chapter, from_verse, to_book, to_chapter, to_verse_start, to_verse_end, votes)

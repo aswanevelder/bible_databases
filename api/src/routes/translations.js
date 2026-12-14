@@ -1,5 +1,6 @@
 const { Router } = require('express');
 const db = require('../config/database');
+const { published } = require('../config/licences');
 
 const router = Router();
 
@@ -7,7 +8,7 @@ const router = Router();
 router.get('/', async (req, res, next) => {
   try {
     const { rows } = await db.query(
-      'SELECT code, title, license FROM translations ORDER BY code'
+      `SELECT code, title, license FROM translations t WHERE ${published('t')} ORDER BY code`
     );
     res.json({ count: rows.length, translations: rows });
   } catch (err) {
@@ -19,7 +20,8 @@ router.get('/', async (req, res, next) => {
 router.get('/:code', async (req, res, next) => {
   try {
     const { rows } = await db.query(
-      'SELECT code, title, license FROM translations WHERE LOWER(code) = LOWER($1)',
+      `SELECT code, title, license FROM translations t
+       WHERE LOWER(code) = LOWER($1) AND ${published('t')}`,
       [req.params.code]
     );
     if (!rows.length) return res.status(404).json({ error: 'Translation not found' });

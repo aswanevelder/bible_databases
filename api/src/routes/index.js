@@ -9,7 +9,7 @@ const router = Router();
 
 router.use('/translations', translations);
 router.use('/translations/:code/books', books);
-router.use('/translations/:code/books/:bookRef/chapters/:chapter/verses', verses);
+router.use('/translations/:code/books/:bookRef/chapters/:chapter', verses);
 router.use('/search', search);
 router.use('/cross-references', crossRefs);
 

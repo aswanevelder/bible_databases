@@ -29,3 +29,11 @@ else
     --environment "Variables={NODE_ENV=production,BIBLE_API_CONNSTR=$BIBLE_API_CONNSTR}" \
     --query FunctionArn --output text
 fi
+
+# Caps: at most 10 requests run at once, which protects the database (2 connections each), the
+# rest of the account's Lambda allowance and the bill. Logs are kept for two weeks.
+aws lambda wait function-updated --region "$REGION" --function-name $FN
+aws lambda put-function-concurrency --region "$REGION" --function-name $FN \
+  --reserved-concurrent-executions 10 --query ReservedConcurrentExecutions --output text
+aws logs create-log-group --region "$REGION" --log-group-name /aws/lambda/$FN 2>/dev/null || true
+aws logs put-retention-policy --region "$REGION" --log-group-name /aws/lambda/$FN --retention-in-days 14

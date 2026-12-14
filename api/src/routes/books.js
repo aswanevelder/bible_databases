@@ -1,5 +1,6 @@
 const { Router } = require('express');
 const db = require('../config/database');
+const { published } = require('../config/licences');
 
 const router = Router({ mergeParams: true });
 
@@ -11,12 +12,12 @@ router.get('/', async (req, res, next) => {
       `SELECT b.id, b.book_number, b.name
        FROM books b
        JOIN translations t ON t.id = b.translation_id
-       WHERE LOWER(t.code) = LOWER($1)
+       WHERE LOWER(t.code) = LOWER($1) AND ${published('t')}
        ORDER BY b.book_number`,
       [code]
     );
     if (!rows.length) {
-      const t = await db.query('SELECT 1 FROM translations WHERE LOWER(code) = LOWER($1)', [code]);
+      const t = await db.query(`SELECT 1 FROM translations t WHERE LOWER(code) = LOWER($1) AND ${published('t')}`, [code]);
       if (!t.rows.length) return res.status(404).json({ error: 'Translation not found' });
     }
     res.json({ translation: code, count: rows.length, books: rows });
@@ -37,7 +38,7 @@ router.get('/:bookRef', async (req, res, next) => {
       `SELECT b.id, b.book_number, b.name
        FROM books b
        JOIN translations t ON t.id = b.translation_id
-       WHERE LOWER(t.code) = LOWER($1)
+       WHERE LOWER(t.code) = LOWER($1) AND ${published('t')}
          AND (${isNumeric ? 'b.book_number = $2' : 'LOWER(b.name) = LOWER($2)'})`,
       [code, isNumeric ? parseInt(ref, 10) : decodeURIComponent(ref)]
     );

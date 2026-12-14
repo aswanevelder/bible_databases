@@ -1,5 +1,6 @@
 const { Router } = require('express');
 const db = require('../config/database');
+const { published } = require('../config/licences');
 
 const router = Router({ mergeParams: true });
 
@@ -10,7 +11,7 @@ async function resolveBook(code, bookRef) {
     `SELECT b.id, b.name, b.book_number
      FROM books b
      JOIN translations t ON t.id = b.translation_id
-     WHERE LOWER(t.code) = LOWER($1)
+     WHERE LOWER(t.code) = LOWER($1) AND ${published('t')}
        AND (${isNumeric ? 'b.book_number = $2' : 'LOWER(b.name) = LOWER($2)'})`,
     [code, isNumeric ? parseInt(bookRef, 10) : decodeURIComponent(bookRef)]
   );
@@ -18,7 +19,8 @@ async function resolveBook(code, bookRef) {
 }
 
 // GET /api/v1/translations/:code/books/:bookRef/chapters/:chapter
-router.get('/', async (req, res, next) => {
+// (also answers at .../chapters/:chapter/verses)
+router.get(['/', '/verses'], async (req, res, next) => {
   try {
     const { code, bookRef, chapter } = req.params;
     const chapterNum = parseInt(chapter, 10);
@@ -50,7 +52,7 @@ router.get('/', async (req, res, next) => {
 
 // GET /api/v1/translations/:code/books/:bookRef/chapters/:chapter/verses/:verse
 // Optional ?to=N returns a range from :verse to N (inclusive)
-router.get('/:verse', async (req, res, next) => {
+router.get('/verses/:verse', async (req, res, next) => {
   try {
     const { code, bookRef, chapter, verse } = req.params;
     const chapterNum = parseInt(chapter, 10);

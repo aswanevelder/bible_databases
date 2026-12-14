@@ -1,5 +1,6 @@
 const { Router } = require('express');
 const db = require('../config/database');
+const { published } = require('../config/licences');
 
 const router = Router();
 
@@ -21,6 +22,7 @@ router.get('/', async (req, res, next) => {
     // Full-text search using the generated tsvector column
     params.push(q.trim());
     conditions.push(`v.search_vector @@ plainto_tsquery('simple', $${params.length})`);
+    conditions.push(published('t'));
 
     if (translation) {
       params.push(translation);
