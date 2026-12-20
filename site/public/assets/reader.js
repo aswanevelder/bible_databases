@@ -56,8 +56,11 @@ async function chaptersOf(b) {
   return all.map((c) => c.chapter).filter((c) => !blank(canonical(b.name), c));
 }
 
+let loading = false; // while a chapter loads, scrolling must not move the place we are about to open
+
 async function open(changes = {}, push = true) {
   const ticket = ++latest;
+  loading = true;
   const newText = changes.t !== undefined;
   Object.assign(at, { v: null, top: null }, changes);
   say("Loading…");
@@ -75,6 +78,8 @@ async function open(changes = {}, push = true) {
     remember(push);
   } catch {
     if (ticket === latest) say("That could not be loaded just now. Try again shortly.");
+  } finally {
+    if (ticket === latest) loading = false;
   }
 }
 
@@ -126,7 +131,7 @@ function keep() {
 
 /** The first verse showing below the sticky bars, or none while still at the top of the chapter. */
 function notePlace() {
-  if ($("reading").hidden) return;
+  if (loading || $("reading").hidden) return;
   const edge = document.querySelector(".bar").getBoundingClientRect().bottom;
   const first = [...document.querySelectorAll(".verse")].find((n) => n.getBoundingClientRect().bottom > edge + 8);
   const place = first ?? [...document.querySelectorAll(".verse")].at(-1); // reading the notes: stay at the last verse
