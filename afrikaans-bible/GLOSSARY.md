@@ -212,6 +212,15 @@
 | גּוּר | gur | **as vreemdeling woon** | ✅ | Committed 2026-12-20 (Gen 12:10); sojourn, live as a resident alien without land rights. |
 | שִׁפְחָה | shifchah | **slavin** | ✅ | Committed 2026-12-20 (Gen 12:16); female slave. Paired with *eved* → slaaf. |
 | נֶגַע | nega | **plaag** | ✅ | Committed 2026-12-20 (Gen 12:17); plague/blow. Links to Ex 11:1 (footnoted). |
+| מִקְנֶה | mikneh | **vee** | ✅ | Committed 2026-12-20 (Gen 13:2, 7; as 4:20); livestock. |
+| רִיב / מְרִיבָה | riv / merivah | **twis** | ✅ | Committed 2026-12-20 (Gen 13:7–8); quarrel/strife. Same root, one rendering. "rusie" considered. |
+| רֹעֶה | ro'eh | **veewagter** | ✅ | Committed 2026-12-20 (Gen 13:7–8); herdsman. |
+| כִּכָּר | kikkar | **streek** (*kikkar hayyarden* → **Jordaanstreek**) | ✅ | Committed 2026-12-20 (Gen 13:10–12); the round district of the Jordan. Kept distinct from *biq'ah* → vlakte. |
+| פָּרַד (niphal) | parad | **(af)skei** | ✅ | Committed 2026-12-20 (Gen 13:9, 11, 14; 10:5). Gen 10:32 re-passed from "versprei" to "afgeskei". |
+| אָהַל | ahal | **tent verskuif** | ✅ | Committed 2026-12-20 (Gen 13:12, 18); denominative "to move one's tent". Distinct from *natah ohel* → "tent opslaan" (12:8). |
+| תְּחִלָּה | techillah | **aanvanklik** | ✅ | Committed 2026-12-20 (Gen 13:3). Distinct from *bereshit* (begin, 1:1) and *rishonah* (die eerste keer, 13:4). |
+| עוֹלָם | olam | **ewig** (*ad/le-olam* → **vir ewig**) | ✅ | Committed 2026-12-20 (Gen 13:15; as 3:22, 9:12, 16 "ewige"). |
+| הִתְהַלֵּךְ | hithallekh | **wandel** | ✅ | Committed 2026-12-20 (Gen 13:17; as 5:22, 24; 6:9). |
 
 ---
 

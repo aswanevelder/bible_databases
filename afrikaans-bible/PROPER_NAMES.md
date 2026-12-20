@@ -284,6 +284,20 @@ carrying the distinction (11:29, 11:31, 12:4).
 
 ---
 
+## Genesis 13 — Abram and Lot part (committed 2026-12-20)
+
+*Abram, Lot, Egipte, Negev, Bet-El, Ai, Kanaän, Kanaäniete, Sodom, Gomorra* already registered.
+
+| Hebrew | Translit. | Afrikaans | Status | First ref / notes |
+|---|---|---|---|---|
+| פְּרִזִּי | Perizzi | **Perissiete** | ✅ | 13:7; transliterated from the Hebrew (*pe* with dagesh → "P"; *z* → "s"), over the Greek-based "Feresiete" (review 2026-12-20) |
+| יַרְדֵּן | Yarden | **Jordaan** | ✅ | 13:10–11; established form, same as the NT (John 1:28). *kikkar hayyarden* → "Jordaanstreek" |
+| צֹעַר | Tso'ar | **Soar** | ✅ | 13:10; *ts* → "S" |
+| מַמְרֵא | Mamre | **Mamre** | ✅ | 13:18; *elonei Mamre* "die eikebome van Mamre"; also a person (14:13) — same name, render identically |
+| חֶבְרוֹן | Chevron | **Hebron** | ✅ | 13:18; established form, also the normal *chet* → "H" |
+
+---
+
 ## New Testament — people & places (John so far)
 
 | Greek | Translit. | Afrikaans | Status | First ref |

@@ -42,3 +42,8 @@ The three wife–sister episodes. Not verbatim, so identical rendering is not re
 shared formulas should match: "Sê tog jy is my suster" / "Sy is my suster" (12:13, 19; 20:2, 5;
 26:7), "Wat het jy my aangedoen?" (12:18; 20:9; 26:10), "'n vrou met 'n mooi voorkoms" (12:11; 26:7).
 
+### Gen 13:16 ↔ Gen 28:14 — 🟡 (later passage not yet translated)
+
+The promise "jou nageslag ... soos die stof van die aarde" (*ka'afar ha'arets*) recurs to Jacob at
+28:14. Use the same wording there ("soos die stof van die aarde").
+

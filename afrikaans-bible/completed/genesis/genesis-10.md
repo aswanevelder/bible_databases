@@ -82,7 +82,7 @@
 
 ## Slot
 
-**32** Dit is die families van die seuns van Noag volgens hulle geslagte, in hulle nasies; en uit hulle het die nasies hulle versprei oor die aarde ná die watervloed.
+**32** Dit is die families van die seuns van Noag volgens hulle geslagte, in hulle nasies; en uit hulle het die nasies hulle op die aarde afgeskei ná die watervloed.
 
 ---
 
@@ -98,13 +98,15 @@
 - 10:14 | "waaruit die Filistyne voortgekom het" — die Filistyne se herkoms word elders ook aan Kaftor verbind (Jer. 47:4; Amos 9:7); die sinsnede staan in Hebreeus ná die Kasluhiete.
 - 10:21 | "die vader van al die seuns van Eber" — *Eber* is die naamgewer agter "Hebreër" (*ivri*). "die broer van Jafet, die oudste" is dubbelsinnig: dit kan beteken Jafet is die oudste (ons lesing), óf dat Sem die ouer broer van Jafet is. Ons lees Jafet as die oudste broer.
 - 10:25 | "Peleg" — die naam (*Peleg*, פֶּלֶג) beteken "verdeling/splitsing" en speel op die werkwoord *niflegah* (נִפְלְגָה, "is verdeel"): "want in sy dae is die aarde verdeel." Die woordspel kan nie in Afrikaans behou word nie. Waarna die verdeling verwys, is omstrede; die waarskynlikste is die verstrooiing by Babel (hfst. 11). Sien ook 1 Kron. 1:19.
-- 10:32 | "versprei" (*nafad*) — dieselfde verstrooiing wat in v.5, 18 begin en in die toring van Babel (11:8–9) sy oorsaak kry.
+- 10:32 | "afgeskei" (*nifredu*, van *parad*) — dieselfde werkwoord as v.5. Die verspreiding van die nasies wat hier opgesom word, kry sy oorsaak in die toring van Babel (11:1–9).
 
 ---
 
 ## Translator's notes
 
 **Divine name.** *YHWH* → **HERE** (v.9, twee keer). *Elohim* kom nie in hierdie hoofstuk voor nie.
+
+**Verse 32 — *nifredu* (hersien 2026-12-20).** Die niphal van *parad* is aanvanklik as "versprei" weergegee, en die voetnoot het die wortel verkeerd as *nafad* aangedui. By die hersiening van Genesis 13 (waar dieselfde werkwoord drie keer as "(af)skei" voorkom) is v.32 na **"afgeskei"** gelyk gemaak, soos v.5. Voetnoot reggestel. *Nog oop:* v.18 *nafotsu* (*puts*) staan steeds as "versprei", terwyl *puts* in Gen 11 as "verstrooi" gekommitteer is — gemerk vir 'n besluit.
 
 **Verses 1, 32 — *toledot*.** "geslagsregister" (committed sense for genealogies, vgl. Gen 5:1). v.32 *letoldotam* → "volgens hulle geslagte". Die hoofstuk is 'n *volkere*register — die enigste van sy soort in die Tora.
 
