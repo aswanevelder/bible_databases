@@ -356,6 +356,20 @@ carrying the distinction (11:29, 11:31, 12:4).
 
 ---
 
+## Genesis 15 — the covenant between the pieces (committed 2026-12-20)
+
+*Damaskus, Ur, Chaldeërs, Eufraat, Perissiete, Refaïete, Amoriete, Kanaäniete, Girgasiete, Jebusiete* already registered; *Het* (10:15) is the ancestor of the Hetiete.
+
+| Hebrew | Translit. | Afrikaans | Status | First ref / notes |
+|---|---|---|---|---|
+| אֱלִיעֶזֶר | Eli'ezer | **Eliëser** | ✅ | 15:2; "Eliëser van Damaskus" |
+| קֵינִי | Qeini | **Keniete** | ✅ | 15:19 |
+| קְנִזִּי | Qenizzi | **Kenissiete** | ✅ | 15:19; *z* → "s", doubled → "ss" (as Perissiete) |
+| קַדְמֹנִי | Qadmoni | **Kadmoniete** | ✅ | 15:19 |
+| חִתִּי | Chitti | **Hetiete** | ✅ | 15:20; descendants of Het (10:15) |
+
+---
+
 ## New Testament — people & places (John so far)
 
 | Greek | Translit. | Afrikaans | Status | First ref |

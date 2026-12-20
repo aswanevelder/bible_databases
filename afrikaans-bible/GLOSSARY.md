@@ -233,6 +233,21 @@
 | בַּעֲלֵי בְרִית | ba'alei berit | **verbondsgenote** | ✅ | Committed 2026-12-20 (Gen 14:13); keeps *berit* → verbond visible. |
 | צַר | tsar | **teëstander** | ✅ | Committed 2026-12-20 (Gen 14:20). Distinct from *oyev* (vyand), not yet met. |
 | מַעֲשֵׂר | ma'aser | **tiende** | ✅ | Committed 2026-12-20 (Gen 14:20). |
+| אָמַן (hifil) | he'emin | **glo** | ✅ | Committed 2026-12-20 (Gen 15:6, first occurrence). The noun *emunah* stays 🟡 geloof/trou. |
+| חָשַׁב | chashav | **reken** | ✅ | Committed 2026-12-20 (Gen 15:6). |
+| יָרַשׁ | yarash | **erf** | ✅ | Committed 2026-12-20 (Gen 15:3, 4, 7, 8): one verb for the heir and the land. "in besit neem" considered for land. |
+| כָּרַת בְּרִית | karat berit | **'n verbond sluit** | ✅ | Committed 2026-12-20 (Gen 15:18; lit. "cut", footnoted). Distinct from *heqim berit* → "oprig" (6:18; 9:9–17). |
+| מַחֲזֶה | machazeh | **gesig** | ✅ | Committed 2026-12-20 (Gen 15:1); vision. |
+| מָגֵן | magen | **skild** | ✅ | Committed 2026-12-20 (Gen 15:1). |
+| שָׂכָר | sakhar | **loon** | ✅ | Committed 2026-12-20 (Gen 15:1). |
+| עֲרִירִי | ariri | **kinderloos** | ✅ | Committed 2026-12-20 (Gen 15:2). |
+| גֵּר | ger | **vreemdeling** | ✅ | Committed 2026-12-20 (Gen 15:13); cf. *gur* → "as vreemdeling woon" (12:10). |
+| עִנָּה | innah | **verdruk** | ✅ | Committed 2026-12-20 (Gen 15:13); = Ex 1:11–12. |
+| דּוֹר | dor | **geslag** | ✅ | Committed 2026-12-20 (Gen 15:16; as 7:1). |
+| שָׁלוֹם | shalom | **vrede** | ✅ | Committed 2026-12-20 (Gen 15:15). |
+| אֵימָה | eimah | **angs** | ✅ | Committed 2026-12-20 (Gen 15:12). Distinct from *mora* (vrees) and *chat* (skrik), 9:2. |
+| גְּזָרִים / בֶּתֶר | gezarim / beter | **stukke** / **helfte** | ✅ | Committed 2026-12-20 (Gen 15:17 / 15:10); distinct words kept distinct. |
+| עַיִט | ayit | **roofvoël** | ✅ | Committed 2026-12-20 (Gen 15:11). |
 
 ---
 

@@ -54,3 +54,18 @@ Hebrews 7:1–2 retells the meeting with Melgisedek. Match our wording: "Melgise
 Gen 14:20 leaves the giver of the tithe unnamed ("En hy het vir hom ..."), while Heb 7:2, 4 names Abram;
 footnote at Hebrews. Ps 110:4 ("priester ... volgens die orde van Melgisedek") must use "Melgisedek".
 
+### Gen 15:6 ↔ Rom 4:3, 9, 22; Gal 3:6; Jas 2:23 — 🟡 (NT side not yet translated)
+
+Per TRANSLATION_POLICY § 2a, every NT quotation must read as our OT: "En hy het in die HERE geglo,
+en Hy het dit vir hom as geregtigheid gereken." The Greek (LXX) has "Abraham believed God" (*tō theō*)
+and the passive "it was reckoned"; keep our wording and footnote the divergence at each NT location.
+
+### Gen 15:5 ↔ Rom 4:18; Heb 11:12 — 🟡
+
+"So sal jou nageslag wees" (Rom 4:18 quotes it); Heb 11:12 alludes to "die sterre van die hemel".
+
+### Gen 15:13–14 ↔ Acts 7:6–7 — 🟡
+
+Stephen quotes the 400 years of being strangers and oppressed. Match "vreemdelinge", "dien",
+"verdruk", "400 jaar", "oordeel".
+
