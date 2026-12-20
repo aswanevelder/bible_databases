@@ -120,7 +120,7 @@
 | εὐλογία | eulogia | **seën** | ✅ | |
 | בָּרוּךְ | baruch | **geseënd** | ✅ | Committed 2026-06-02 (Gen 9:26); "blessed" (passive adj.). Cf. *berakah* → seën. |
 | קְלָלָה | qelalah | **vloek** | ✅ | |
-| קָלַל | qalal | **vervloek** (vloek-sin) / **weggetrek** (afneem-sin) | ✅ | Committed 2026-06-02. Two senses: at Gen 8:21 "curse" → **vervloek** (team decision 2026-06-02 to keep the strong echo of the 3:17 ground-curse, **deliberately sharing "vervloek" with *arar*** — the distinct-verb point carried by the footnote, not the body); at Gen 8:8, 11 "abate" (of the floodwaters) → **weggetrek** (kept distinct from *shakhakh* "bedaar" v.1 and *chaser* "afgeneem" vv.3, 5). **Third arm added 2026-12-20 (Gen 12:3):** where *qalal* stands beside *arar* in the same context → **gering ag** ("wie jou gering ag, sal Ek vervloek"), so the source's asymmetry (light contempt answered by the heavy curse) shows in the body. 8:21 unchanged (no *arar* there). |
+| קָלַל | qalal | **vervloek** (vloek-sin) / **weggetrek** (afneem-sin) | ✅ | Committed 2026-06-02. Two senses: at Gen 8:21 "curse" → **vervloek** (team decision 2026-06-02 to keep the strong echo of the 3:17 ground-curse, **deliberately sharing "vervloek" with *arar*** — the distinct-verb point carried by the footnote, not the body); at Gen 8:8, 11 "abate" (of the floodwaters) → **weggetrek** (kept distinct from *shakhakh* "bedaar" v.1 and *chaser* "afgeneem" vv.3, 5). **Third arm added 2026-12-20 (Gen 12:3):** where *qalal* stands beside *arar* in the same context → **gering ag** ("wie jou gering ag, sal Ek vervloek"), so the source's asymmetry (light contempt answered by the heavy curse) shows in the body. 8:21 unchanged (no *arar* there). **Basic sense extended 2026-12-20 (Gen 16:4–5):** qal *qalal* "be slight (in someone's eyes)" → **gering word** ("het haar meesteres gering geword in haar oë"), the same word as 12:3. |
 | טָהוֹר | tahor | **rein** | ✅ | Committed 2026-06-01 (Gen 7:2); ritually clean; first occurrence, well before the Mosaic law. Distinct from *qadosh* (heilig) |
 | טָמֵא | tame | **onrein** | ✅ | Committed 2026-06-01 (Gen 7:2, 8 — there phrased "nie rein nie", matching the Hebrew negation); ritually unclean |
 | רַחֲמִים | rachamim | **barmhartigheid** | ✅ | |
@@ -248,6 +248,16 @@
 | אֵימָה | eimah | **angs** | ✅ | Committed 2026-12-20 (Gen 15:12). Distinct from *mora* (vrees) and *chat* (skrik), 9:2. |
 | גְּזָרִים / בֶּתֶר | gezarim / beter | **stukke** / **helfte** | ✅ | Committed 2026-12-20 (Gen 15:17 / 15:10); distinct words kept distinct. |
 | עַיִט | ayit | **roofvoël** | ✅ | Committed 2026-12-20 (Gen 15:11). |
+| מַלְאַךְ יהוה | mal'akh YHWH | **die engel van die HERE** | ✅ | Committed 2026-12-20 (Gen 16:7, first occurrence). **Lower case, OT-wide**: the Hebrew has no capitals, and a capital would write one interpretation (the angel as God himself) into the text. The identity question is footnoted where the text raises it (16:13; 22:11–12; Ex 3:2–6). |
+| מַלְאָךְ | mal'akh | **engel** | ✅ | Committed 2026-12-20 (Gen 16:7); as *angelos* → engel. "boodskapper" only for human messengers. |
+| גְּבִירָה | gevirah | **meesteres** | ✅ | Committed 2026-12-20 (Gen 16:4, 8, 9). |
+| עֳנִי / הִתְעַנָּה | oni / hit'annah | **verdrukking** / **jou laat verdruk** | ✅ | Committed 2026-12-20 (Gen 16:9, 11); same root as *innah* → verdruk (15:13; 16:6). |
+| בָּרַח | barach | **wegvlug** | ✅ | Committed 2026-12-20 (Gen 16:6, 8); distinct from *nus* → vlug (14:10). |
+| עַיִן (water) | ayin | **fontein** | ✅ | Committed 2026-12-20 (Gen 16:7; 14:7). |
+| בְּאֵר | be'er | **put** | ✅ | Committed 2026-12-20 (Gen 16:14; 14:10). |
+| פֶּרֶא | pere | **wilde-esel** | ✅ | Committed 2026-12-20 (Gen 16:12). |
+| אֵל רֳאִי | El ro'i | **God-wat-my-sien** | ✅ | Committed 2026-12-20 (Gen 16:13); the divine name Hagar gives, hyphenated as a name. |
+| בָּנָה (niphal) | nibnah | **gebou word** | ✅ | Committed 2026-12-20 (Gen 16:2); *banah* → bou (2:22); the *ben* pun footnoted. |
 
 ---
 

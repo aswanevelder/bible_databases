@@ -25,5 +25,5 @@ Text (Westminster Leningrad Codex) for the Old Testament and the Greek critical 
   (an AOV-specific sidecar; carried into the database as an additive `AOV_footnotes` table).
 
 ## Currently included
-- Genesis 1–15
+- Genesis 1–16
 - John 1–2

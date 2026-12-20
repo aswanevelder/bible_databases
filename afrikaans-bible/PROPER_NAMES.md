@@ -370,6 +370,20 @@ carrying the distinction (11:29, 11:31, 12:4).
 
 ---
 
+## Genesis 16 — Hagar and Ishmael (committed 2026-12-20)
+
+*Abram, Sarai, Kanaän, Kades, Egipte* already registered.
+
+| Hebrew | Translit. | Afrikaans | Status | First ref / notes |
+|---|---|---|---|---|
+| הָגָר | Hagar | **Hagar** | ✅ | 16:1 |
+| יִשְׁמָעֵאל | Yishma'el | **Ismael** | ✅ | 16:11; "God hoor", footnoted |
+| שׁוּר | Shur | **Sur** | ✅ | 16:7 |
+| בְּאֵר לַחַי רֹאִי | Be'er Lachai Ro'i | **Beer-Lahai-Roï** | ✅ | 16:14; "put van die Lewende wat my sien" |
+| בֶּרֶד | Bered | **Bered** | ✅ | 16:14 |
+
+---
+
 ## New Testament — people & places (John so far)
 
 | Greek | Translit. | Afrikaans | Status | First ref |

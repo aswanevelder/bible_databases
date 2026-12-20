@@ -69,3 +69,20 @@ and the passive "it was reckoned"; keep our wording and footnote the divergence 
 Stephen quotes the 400 years of being strangers and oppressed. Match "vreemdelinge", "dien",
 "verdruk", "400 jaar", "oordeel".
 
+### Gen 16:2–3 ↔ Gen 3:6, 17 — ✅ (internal echo)
+
+"na die stem van ... geluister" (16:2 = 3:17) and "geneem ... aan haar man gegee" (16:3 = 3:6) keep identical
+Afrikaans so the echo of the Fall stays visible.
+
+### Gen 16:10 ↔ Gen 3:16; 22:17 — 🟡
+
+*harbah arbeh* → "grootliks vermeerder" in all three.
+
+### Gen 16:12 ↔ Gen 25:18 — 🟡
+
+"teenoor al sy broers" (*al-penei kol-echav*): match at 25:18.
+
+### Gen 16 ↔ Gal 4:21–31 — 🟡 (NT side not yet translated)
+
+Paul's Hagar allegory: keep "Hagar", "slavin" and "die vrye vrou" consistent with Gen 16 and 21.
+
