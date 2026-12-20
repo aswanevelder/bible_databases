@@ -1,6 +1,12 @@
 # Afrikaanse Oorspronklike Vertaling (AOV)
 
-**License:** Proprietary (© project owners; original derivative work, freely usable in the project's own commercial API)
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Anyone may copy, share, adapt and use this translation, including commercially, provided they give
+credit: *"Afrikaanse Oorspronklike Vertaling (AOV), CC BY 4.0"*, with a link to
+https://creativecommons.org/licenses/by/4.0/ and an indication of any changes made. The New Testament
+portion is translated from StatResGNT (CC BY 4.0), which should be credited as well. Released under this
+licence on 2026-12-20 by the project owners, who hold the copyright.
 
 **Language:** Afrikaans (`af`)
 
@@ -19,5 +25,5 @@ Text (Westminster Leningrad Codex) for the Old Testament and the Greek critical 
   (an AOV-specific sidecar; carried into the database as an additive `AOV_footnotes` table).
 
 ## Currently included
-- Genesis 1–2
+- Genesis 1–13
 - John 1–2

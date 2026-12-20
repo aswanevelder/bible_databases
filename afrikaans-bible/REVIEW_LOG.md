@@ -67,6 +67,7 @@
 | 2026-12-20 | Gen 10:32 *nifredu* re-pass | Changed "versprei" → **"afgeskei"** so that the niphal of *parad* has one rendering (10:5, 32; 13:9, 11, 14). Footnote 10:32 corrected (root *parad*, not *nafad*). | Genesis 10 (re-passed). |
 | 2026-12-20 | Gen 10:18 *puts* re-pass | **Resolved** (was flagged open earlier the same day): 10:18 *nafotsu* "het ... versprei" → **"is ... verstrooi"**, so *puts* has one rendering (10:18; 11:4, 8, 9). Passive, matching the niphal. | Genesis 10 (re-passed). |
 | 2026-12-20 | *Moreh* → **Morê** | Proper name changed from "More" to **"Morê"** at the project owner's request: the circumflex marks the pronounced final *-eh* and stops the name reading as "môre". Re-passed Gen 12:6 (body, footnote, notes) and the 13:18 footnote; `PROPER_NAMES.md` updated. | Genesis 12, 13 (re-passed); Deut 11:30, Judg 7:1 later. |
+| 2026-12-20 | **Licence: CC BY 4.0** | The project owner released the AOV under **Creative Commons Attribution 4.0 International** (was "Proprietary"). Copyright stays with the project owners; reuse requires the credit "Afrikaanse Oorspronklike Vertaling (AOV), CC BY 4.0". Recorded in `TRANSLATION_POLICY.md` § 1a, `CLAUDE.md` and `sources/af/AOV/README.md`. The reader now also states the source text under every chapter (Hebrew Masoretic Text for the OT, StatResGNT for the NT). | All released text. |
 
 ---
 

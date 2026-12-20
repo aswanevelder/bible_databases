@@ -15,7 +15,7 @@
 
 **Approach.** Translate directly from the Hebrew Masoretic Text (OT) and Greek critical text (NT) into Afrikaans, with Claude as a translation assistant and human theologians/Afrikaans speakers as reviewers. Every verse must be reviewed by a qualified human before commercial release.
 
-**Critical legal note.** This project produces a derivative work from public-domain source texts. The team owns the copyright on the resulting Afrikaans text. Do NOT translate from a copyrighted Afrikaans translation — translate from the source languages, period. Even consulting AFR53 for style risks contamination; consult sparingly and never copy phrasing.
+**Critical legal note.** This project produces a derivative work from public-domain source texts. The team owns the copyright on the resulting Afrikaans text and releases it under **CC BY 4.0** (committed 2026-12-20; see `TRANSLATION_POLICY.md` § 1a). Do NOT translate from a copyrighted Afrikaans translation — translate from the source languages, period. Even consulting AFR53 for style risks contamination; consult sparingly and never copy phrasing.
 
 ---
 

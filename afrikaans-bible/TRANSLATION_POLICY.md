@@ -45,6 +45,21 @@ Byzantine variants where they affect meaning or match AFR-market reader expectat
 
 ---
 
+## 1a. Licence of the translation (COMMITTED 2026-12-20)
+
+The AOV is released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. The project
+owners keep the copyright; anyone may copy, adapt and use the text, commercially too, provided they
+credit *"Afrikaanse Oorspronklike Vertaling (AOV), CC BY 4.0"* and indicate any changes. The New
+Testament is translated from StatResGNT (CC BY 4.0), which must be credited too. The licence is stated
+in `sources/af/AOV/README.md` (the reader and the API take it from there) and shown under every chapter,
+with the source text: the Hebrew Masoretic Text (WLC) for the OT, StatResGNT for the NT.
+
+A CC BY release cannot be withdrawn for copies already distributed. This is one more reason the
+clean-provenance rules above (translate only from WLC/StatResGNT; never copy wording from a copyrighted
+Afrikaans Bible) are non-negotiable: every released verse must be ours to license.
+
+---
+
 ## 2. Resolved decisions (COMMITTED)
 
 These were the open 🔴/🟡 items blocking work. Each agrees with what `genesis-01.md` and

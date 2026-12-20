@@ -97,7 +97,7 @@ function draw(verses) {
       return [span, " "];
     }),
   );
-  $("licence").textContent = `${$("translation").selectedOptions[0]?.title ?? at.t}. Licence: ${meta[at.t]?.[1] ?? "Not stated"}. Tap a verse for cross-references.`;
+  $("licence").textContent = `${$("translation").selectedOptions[0]?.title ?? at.t}. ${sourceText()}Licence: ${meta[at.t]?.[1] ?? "Not stated"}. Tap a verse for cross-references.`;
   const first = books[0] === book() && at.c === chapters[0];
   const last = books.at(-1) === book() && at.c === chapters.at(-1);
   $("prev").disabled = first;
@@ -112,6 +112,18 @@ function draw(verses) {
     target.scrollIntoView({ block: "center" });
   } else if (at.top && $(`v${at.top}`)) $(`v${at.top}`).scrollIntoView();
   else window.scrollTo(0, 0);
+}
+
+const NEW_TESTAMENT = new Set(["Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians",
+  "Galatians", "Ephesians", "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy",
+  "Titus", "Philemon", "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation"]);
+
+/** What the AOV was translated from: it is our own translation, made directly from the original languages. */
+function sourceText() {
+  if (at.t !== "AOV") return "";
+  return NEW_TESTAMENT.has(at.b)
+    ? "Translated directly from the Greek New Testament (Statistical Restoration Greek New Testament, CC BY 4.0). "
+    : "Translated directly from the Hebrew Masoretic Text (Westminster Leningrad Codex). ";
 }
 
 function remember(push) {
