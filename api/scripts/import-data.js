@@ -2,7 +2,7 @@
  * Import all Bible translations and cross-references into the normalized schema.
  *
  * Usage:
- *   node scripts/import-data.js [--translations-only] [--xref-only] [--translation KJV]
+ *   node scripts/import-data.js [--translations-only] [--xref-only] [--translation KJV [--replace]]
  *
  * Environment variables:
  *   BIBLE_JSON_DIR   Path to formats/json directory
@@ -12,6 +12,10 @@
  *
  * The script is idempotent — re-running it skips already-imported translations
  * and skips cross-references if the table is already populated.
+ *
+ * --replace (with --translation) reloads that one translation: its books and verses are
+ * deleted and re-inserted in the same transaction, so readers never see a partial text.
+ * Use it to publish an updated translation, e.g. a newly promoted AOV chapter.
  */
 require('dotenv').config();
 
@@ -41,6 +45,11 @@ const singleCode       = (() => {
   const idx = args.indexOf('--translation');
   return idx !== -1 ? args[idx + 1] : null;
 })();
+const replace = args.includes('--replace');
+if (replace && !singleCode) {
+  console.error('--replace needs --translation <CODE>');
+  process.exit(1);
+}
 
 // --------------------------------------------------------------------------
 // Helpers
@@ -100,7 +109,9 @@ async function importTranslation(filePath) {
       'SELECT COUNT(*) AS cnt FROM books WHERE translation_id = $1',
       [translationId]
     );
-    if (parseInt(existing.rows[0].cnt, 10) > 0) {
+    if (replace) {
+      await client.query('DELETE FROM books WHERE translation_id = $1', [translationId]);
+    } else if (parseInt(existing.rows[0].cnt, 10) > 0) {
       console.log(`  [skip] ${code} already imported`);
       await client.query('ROLLBACK');
       return;
