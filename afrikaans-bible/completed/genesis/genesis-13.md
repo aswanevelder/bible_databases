@@ -68,7 +68,7 @@
 - 13:15 | "vir ewig" (*ad-olam*) — die belofte van 12:7 word nou uitgebrei: die hele land, aan Abram self én aan sy nageslag, vir altyd.
 - 13:16 | "soos die stof van die aarde" — die eerste van die beelde vir die talrykheid van Abram se nageslag (later die sterre, 15:5, en die sand van die see, 22:17). "aarde" (*erets*) — dieselfde woord wat in vv.15, 17 "land" is.
 - 13:17 | "wandel deur die land" (*hithallekh ba'arets*) — dieselfde werkwoordsvorm as die "wandel" van Henog en Noag met God (5:22; 6:9); hier ook moontlik 'n regshandeling: wie die land te voet deurgaan, neem dit in besit.
-- 13:18 | "eikebome van Mamre" (*elonei mamre*) — vgl. "die eikeboom van More" (12:6). Mamre is ook die naam van 'n bondgenoot van Abram (14:13). Hebron word later die begraafplek van die aartsvaders (23:19).
+- 13:18 | "eikebome van Mamre" (*elonei mamre*) — vgl. "die eikeboom van Morê" (12:6). Mamre is ook die naam van 'n bondgenoot van Abram (14:13). Hebron word later die begraafplek van die aartsvaders (23:19).
 
 ---
 

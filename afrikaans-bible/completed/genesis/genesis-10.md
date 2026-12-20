@@ -50,7 +50,7 @@
 
 **17** en die Hewiete en die Arkiete en die Siniete
 
-**18** en die Arwadiete en die Semariete en die Hamatiete; en daarna het die families van die Kanaäniete versprei.
+**18** en die Arwadiete en die Semariete en die Hamatiete; en daarna is die families van die Kanaäniete verstrooi.
 
 **19** En die grens van die Kanaäniete was van Sidon af, in die rigting van Gerar, tot by Gasa; in die rigting van Sodom en Gomorra en Adma en Seboïm, tot by Lesa.
 
@@ -106,7 +106,9 @@
 
 **Divine name.** *YHWH* → **HERE** (v.9, twee keer). *Elohim* kom nie in hierdie hoofstuk voor nie.
 
-**Verse 32 — *nifredu* (hersien 2026-12-20).** Die niphal van *parad* is aanvanklik as "versprei" weergegee, en die voetnoot het die wortel verkeerd as *nafad* aangedui. By die hersiening van Genesis 13 (waar dieselfde werkwoord drie keer as "(af)skei" voorkom) is v.32 na **"afgeskei"** gelyk gemaak, soos v.5. Voetnoot reggestel. *Nog oop:* v.18 *nafotsu* (*puts*) staan steeds as "versprei", terwyl *puts* in Gen 11 as "verstrooi" gekommitteer is — gemerk vir 'n besluit.
+**Verse 32 — *nifredu* (hersien 2026-12-20).** Die niphal van *parad* is aanvanklik as "versprei" weergegee, en die voetnoot het die wortel verkeerd as *nafad* aangedui. By die hersiening van Genesis 13 (waar dieselfde werkwoord drie keer as "(af)skei" voorkom) is v.32 na **"afgeskei"** gelyk gemaak, soos v.5. Voetnoot reggestel. 
+
+**Verse 18 — *nafotsu* (hersien 2026-12-20).** Die niphal van *puts* is aanvanklik as "versprei" weergegee. *puts* is by Gen 11 as **"verstrooi"** gekommitteer (11:4, 8, 9), dus is v.18 gelyk gemaak: "daarna is die families van die Kanaäniete verstrooi" (passief, soos die niphal en soos "verstrooi word" in 11:4).
 
 **Verses 1, 32 — *toledot*.** "geslagsregister" (committed sense for genealogies, vgl. Gen 5:1). v.32 *letoldotam* → "volgens hulle geslagte". Die hoofstuk is 'n *volkere*register — die enigste van sy soort in die Tora.
 

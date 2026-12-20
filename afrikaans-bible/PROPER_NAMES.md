@@ -275,7 +275,7 @@ carrying the distinction (11:29, 11:31, 12:4).
 | Hebrew | Translit. | Afrikaans | Status | First ref / notes |
 |---|---|---|---|---|
 | שְׁכֶם | Shekhem | **Sigem** | ✅ | 12:6; established form (also the person in Gen 33–34 — same name, render identically) |
-| מוֹרֶה | Moreh | **More** | ✅ | 12:6; *elon moreh* "die eikeboom van More" (name means "teacher/oracle") |
+| מוֹרֶה | Moreh | **Morê** | ✅ | 12:6; *elon moreh* "die eikeboom van Morê" (name means "teacher/oracle"). Circumflex added 2026-12-20 so the final *-eh* is pronounced and the name doesn't read as "môre". Same form at Deut 11:30, Judg 7:1 |
 | בֵּית־אֵל | Beit-El | **Bet-El** | ✅ | 12:8; established form, hyphenated |
 | הָעַי | ha-Ai | **Ai** | ✅ | 12:8; article dropped in Afrikaans (lit. "the ruin", footnoted) |
 | נֶגֶב | Negev | **Negev** | ✅ | 12:9; the southern region (also "south") |

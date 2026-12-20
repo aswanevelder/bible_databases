@@ -202,7 +202,7 @@
 | חֵמָר | chemar | **asfalt** | ✅ | Committed 2026-06-07 (Gen 11:3); bitumen. Distinct from *kofer* → pik (Gen 6:14). The *chemar/chomer* wordplay is footnoted. |
 | חֹמֶר | chomer | **messelklei** | ✅ | Committed 2026-06-07 (Gen 11:3); mortar/clay. |
 | בָּלַל | balal | **verwar** | ✅ | Committed 2026-06-07 (Gen 11:7 *navlah*, 9); confuse/confound. Puns on "Babel" (footnoted, the pun cannot survive in Afrikaans). One rendering for the one root (*navlah*/*balal*). |
-| פּוּץ | puts | **verstrooi** | ✅ | Committed 2026-06-07 (Gen 11:4, 8, 9); scatter. One rendering throughout: the scattering the people *fear* (v.4) is what the LORD *does* (vv.8–9). |
+| פּוּץ | puts | **verstrooi** | ✅ | Committed 2026-06-07 (Gen 11:4, 8, 9); scatter. Gen 10:18 (*nafotsu*) aligned from "versprei" on 2026-12-20. One rendering throughout: the scattering the people *fear* (v.4) is what the LORD *does* (vv.8–9). |
 | בִּקְעָה | biq'ah | **vlakte** | ✅ | Committed 2026-06-07 (Gen 11:2); plain/valley. |
 | עֲקָרָה | aqarah | **onvrugbaar** | ✅ | Committed 2026-06-07 (Gen 11:30); barren. Sarai is the first of the barren matriarchs — opens the Gen 12–21 promise-tension. |
 | מוֹלֶדֶת | moledet | **geboorteland** | ✅ | Committed 2026-12-20 (Gen 12:1); birthplace/kindred. Matches 11:28 (*eretz moladeto* → "die land van sy geboorte"). Alt. "verwante" considered. |

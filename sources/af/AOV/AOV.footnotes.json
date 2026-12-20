@@ -1750,6 +1750,15 @@
         {
             "book": "Genesis",
             "chapter": 10,
+            "verse": 18,
+            "verse_end": null,
+            "type": "translator",
+            "marker": null,
+            "text": "**Verse 18 — *nafotsu* (hersien 2026-12-20).** Die niphal van *puts* is aanvanklik as \"versprei\" weergegee. *puts* is by Gen 11 as **\"verstrooi\"** gekommitteer (11:4, 8, 9), dus is v.18 gelyk gemaak: \"daarna is die families van die Kanaäniete verstrooi\" (passief, soos die niphal en soos \"verstrooi word\" in 11:4)."
+        },
+        {
+            "book": "Genesis",
+            "chapter": 10,
             "verse": 19,
             "verse_end": null,
             "type": "translator",
@@ -1826,7 +1835,7 @@
             "verse_end": null,
             "type": "translator",
             "marker": null,
-            "text": "**Verse 32 — *nifredu* (hersien 2026-12-20).** Die niphal van *parad* is aanvanklik as \"versprei\" weergegee, en die voetnoot het die wortel verkeerd as *nafad* aangedui. By die hersiening van Genesis 13 (waar dieselfde werkwoord drie keer as \"(af)skei\" voorkom) is v.32 na **\"afgeskei\"** gelyk gemaak, soos v.5. Voetnoot reggestel. *Nog oop:* v.18 *nafotsu* (*puts*) staan steeds as \"versprei\", terwyl *puts* in Gen 11 as \"verstrooi\" gekommitteer is — gemerk vir 'n besluit."
+            "text": "**Verse 32 — *nifredu* (hersien 2026-12-20).** Die niphal van *parad* is aanvanklik as \"versprei\" weergegee, en die voetnoot het die wortel verkeerd as *nafad* aangedui. By die hersiening van Genesis 13 (waar dieselfde werkwoord drie keer as \"(af)skei\" voorkom) is v.32 na **\"afgeskei\"** gelyk gemaak, soos v.5. Voetnoot reggestel."
         },
         {
             "book": "Genesis",
@@ -2141,7 +2150,7 @@
             "verse_end": null,
             "type": "translator",
             "marker": null,
-            "text": "**Proper-name renderings.** *Reeds geregistreer:* Abram, Sarai, Lot, Haran (stad), Kanaän, Kanaäniete, Egipte. *Nuut:* **Sigem** (*Shekhem*), **More** (*Moreh*), **Bet-El** (*Beit-El*), **Ai** (*ha-Ai*), **Negev** (*Negev*), **Farao** (*Par'oh*, titel), **Egiptenare** (*Mitsrim*)."
+            "text": "**Proper-name renderings.** *Reeds geregistreer:* Abram, Sarai, Lot, Haran (stad), Kanaän, Kanaäniete, Egipte. *Nuut:* **Sigem** (*Shekhem*), **Morê** (*Moreh*), **Bet-El** (*Beit-El*), **Ai** (*ha-Ai*), **Negev** (*Negev*), **Farao** (*Par'oh*, titel), **Egiptenare** (*Mitsrim*)."
         },
         {
             "book": "Genesis",
@@ -2294,7 +2303,7 @@
             "verse_end": null,
             "type": "reader",
             "marker": "a",
-            "text": "\"eikeboom van More\" (*elon moreh*) — *elon* is 'n groot boom (eik of terpentyn); *moreh* beteken \"onderwyser\" of \"orakelgewer\", daarom waarskynlik 'n heilige plek. \"Sigem\" (*Shekhem*) — later 'n sleutelplek (hfst. 34; Josua 24). \"die Kanaäniete was toe in die land\" — Hebreeus enkelvoud-kollektief (*ha-Kena'ani*); die opmerking plaas die belofte van v.7 teen die agtergrond van die bestaande bewoners."
+            "text": "\"eikeboom van Morê\" (*elon moreh*) — *elon* is 'n groot boom (eik of terpentyn); *moreh* beteken \"onderwyser\" of \"orakelgewer\", daarom waarskynlik 'n heilige plek. \"Sigem\" (*Shekhem*) — later 'n sleutelplek (hfst. 34; Josua 24). \"die Kanaäniete was toe in die land\" — Hebreeus enkelvoud-kollektief (*ha-Kena'ani*); die opmerking plaas die belofte van v.7 teen die agtergrond van die bestaande bewoners."
         },
         {
             "book": "Genesis",
@@ -2303,7 +2312,7 @@
             "verse_end": null,
             "type": "translator",
             "marker": null,
-            "text": "**Verse 6 — *ha-Kena'ani*.** Enkelvoud-kollektief met lidwoord → **\"die Kanaäniete\"** (meervoud), volgens die vaste weergawe van dieselfde vorm in 10:18–19. *elon* → \"eikeboom\" (alternatief: \"terpentynboom\"); *Moreh* → \"More\". *Shekhem* → **\"Sigem\"** (gevestigde vorm)."
+            "text": "**Verse 6 — *ha-Kena'ani*.** Enkelvoud-kollektief met lidwoord → **\"die Kanaäniete\"** (meervoud), volgens die vaste weergawe van dieselfde vorm in 10:18–19. *elon* → \"eikeboom\" (alternatief: \"terpentynboom\"); *Moreh* → \"Morê\" (met kappie: die slot-*e* word uitgespreek soos in *Moreh*, en die naam lees nie as \"môre\" nie; hersien 2026-12-20). *Shekhem* → **\"Sigem\"** (gevestigde vorm)."
         },
         {
             "book": "Genesis",
@@ -2870,7 +2879,7 @@
             "verse_end": null,
             "type": "reader",
             "marker": "a",
-            "text": "\"eikebome van Mamre\" (*elonei mamre*) — vgl. \"die eikeboom van More\" (12:6). Mamre is ook die naam van 'n bondgenoot van Abram (14:13). Hebron word later die begraafplek van die aartsvaders (23:19)."
+            "text": "\"eikebome van Mamre\" (*elonei mamre*) — vgl. \"die eikeboom van Morê\" (12:6). Mamre is ook die naam van 'n bondgenoot van Abram (14:13). Hebron word later die begraafplek van die aartsvaders (23:19)."
         },
         {
             "book": "Genesis",
