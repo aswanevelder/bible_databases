@@ -18,3 +18,27 @@
 
 Verbatim parallel; **must use identical Afrikaans rendering.**
 The translator's note on Gen 10:25 covers both occurrences.
+
+### Gen 12:3 ↔ Gal 3:8 — 🟡 (NT side not yet translated)
+
+Galatians 3:8 quotes Gen 12:3b. Per TRANSLATION_POLICY § 2a, the NT rendering must match our
+OT wording: "in jou sal al die families van die grond geseën word". Gal 3:8 follows the LXX
+("al die nasies", *panta ta ethnē*); footnote that divergence when Galatians is reached.
+
+### Gen 12:7 ↔ Gal 3:16 — 🟡 (NT side not yet translated)
+
+Paul's argument turns on the **singular** *zera* / *sperma*. Keep "nageslag" (grammatically
+singular collective) and footnote at Gal 3:16. See Gen 12:7 footnote.
+
+### Gen 12:1 ↔ Acts 7:3 — 🟡 (NT side not yet translated)
+
+Stephen quotes Gen 12:1. Match "Gaan weg uit jou land en uit jou geboorteland ..." where the
+Greek allows; Acts 7:3 omits "jou vader se huis" (LXX/abridgement) — footnote there.
+Acts 7:4 also places Abram's departure **after** Terag's death (see Gen 12:4 footnote).
+
+### Gen 12:10–20 ↔ Gen 20:1–18 ↔ Gen 26:6–11 — 🟡 (narrative parallels, not verbatim)
+
+The three wife–sister episodes. Not verbatim, so identical rendering is not required, but the
+shared formulas should match: "Sê tog jy is my suster" / "Sy is my suster" (12:13, 19; 20:2, 5;
+26:7), "Wat het jy my aangedoen?" (12:18; 20:9; 26:10), "'n vrou met 'n mooi voorkoms" (12:11; 26:7).
+

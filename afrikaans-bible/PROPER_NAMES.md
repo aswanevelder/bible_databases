@@ -267,6 +267,22 @@ a footnote. Footnoted at 11:29, 31.
 
 ---
 
+## Genesis 12 — the call of Abram + Abram in Egypt (committed 2026-12-20)
+
+*Abram, Sarai, Lot, Charan, Kanaän, Kanaäniete* already registered (Gen 10–11). The country *Mitsrayim* → **Egipte** (see the Misraim/Egipte crux, Gen 10).
+
+| Hebrew | Translit. | Afrikaans | Status | First ref / notes |
+|---|---|---|---|---|
+| שְׁכֶם | Shekhem | **Sigem** | ✅ | 12:6; established form (also the person in Gen 33–34 — same name, render identically) |
+| מוֹרֶה | Moreh | **More** | ✅ | 12:6; *elon moreh* "die eikeboom van More" (name means "teacher/oracle") |
+| בֵּית־אֵל | Beit-El | **Bet-El** | ✅ | 12:8; established form, hyphenated |
+| הָעַי | ha-Ai | **Ai** | ✅ | 12:8; article dropped in Afrikaans (lit. "the ruin", footnoted) |
+| נֶגֶב | Negev | **Negev** | ✅ | 12:9; the southern region (also "south") |
+| פַּרְעֹה | Par'oh | **Farao** | ✅ | 12:15; royal title used as a name; established form |
+| מִצְרִים | Mitsrim | **Egiptenare** | ✅ | 12:12, 14; the people of Egipte (gentilic) |
+
+---
+
 ## New Testament — people & places (John so far)
 
 | Greek | Translit. | Afrikaans | Status | First ref |

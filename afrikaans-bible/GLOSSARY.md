@@ -66,7 +66,7 @@
 | δόξα | doxa | **heerlikheid** | ✅ | |
 | קָדוֹשׁ | qadosh | **heilig** | ✅ | |
 | ἅγιος | hagios | **heilig** | ✅ | |
-| נֶפֶשׁ | nephesh | **lewende wese** / **lewe** / **siel** | ✅ | Committed 2026-05-30. Context rules: `lewende wese` for creatures (incl. Gen 2:7), `lewe` where it means life, `siel` only for clearly inner/emotional contexts. Document choice per occurrence. |
+| נֶפֶשׁ | nephesh | **lewende wese** / **lewe** / **siel** | ✅ | Committed 2026-05-30. Context rules: `lewende wese` for creatures (incl. Gen 2:7), `lewe` where it means life, `siel` only for clearly inner/emotional contexts. **Fourth arm added 2026-12-20 (Gen 12:5):** collective *nefesh* for a group of persons (*ha-nefesh asher asu*, the household acquired in Charan) → **mense**. Document choice per occurrence. |
 | ψυχή | psuchē | **siel** / **lewe** | ✅ | Committed 2026-05-30; match nephesh by context. |
 | נְשָׁמָה | neshamah | **asem** | ✅ | "asem van die lewe" (Gen 2:7); keep distinct from *ruach* (Gees/wind) and *nephesh* (wese). Committed 2026-05-30 |
 | בָּשָׂר | basar | **vlees** | ✅ | |
@@ -120,7 +120,7 @@
 | εὐλογία | eulogia | **seën** | ✅ | |
 | בָּרוּךְ | baruch | **geseënd** | ✅ | Committed 2026-06-02 (Gen 9:26); "blessed" (passive adj.). Cf. *berakah* → seën. |
 | קְלָלָה | qelalah | **vloek** | ✅ | |
-| קָלַל | qalal | **vervloek** (vloek-sin) / **weggetrek** (afneem-sin) | ✅ | Committed 2026-06-02. Two senses: at Gen 8:21 "curse" → **vervloek** (team decision 2026-06-02 to keep the strong echo of the 3:17 ground-curse, **deliberately sharing "vervloek" with *arar*** — the distinct-verb point carried by the footnote, not the body); at Gen 8:8, 11 "abate" (of the floodwaters) → **weggetrek** (kept distinct from *shakhakh* "bedaar" v.1 and *chaser* "afgeneem" vv.3, 5). |
+| קָלַל | qalal | **vervloek** (vloek-sin) / **weggetrek** (afneem-sin) | ✅ | Committed 2026-06-02. Two senses: at Gen 8:21 "curse" → **vervloek** (team decision 2026-06-02 to keep the strong echo of the 3:17 ground-curse, **deliberately sharing "vervloek" with *arar*** — the distinct-verb point carried by the footnote, not the body); at Gen 8:8, 11 "abate" (of the floodwaters) → **weggetrek** (kept distinct from *shakhakh* "bedaar" v.1 and *chaser* "afgeneem" vv.3, 5). **Third arm added 2026-12-20 (Gen 12:3):** where *qalal* stands beside *arar* in the same context → **gering ag** ("wie jou gering ag, sal Ek vervloek"), so the source's asymmetry (light contempt answered by the heavy curse) shows in the body. 8:21 unchanged (no *arar* there). |
 | טָהוֹר | tahor | **rein** | ✅ | Committed 2026-06-01 (Gen 7:2); ritually clean; first occurrence, well before the Mosaic law. Distinct from *qadosh* (heilig) |
 | טָמֵא | tame | **onrein** | ✅ | Committed 2026-06-01 (Gen 7:2, 8 — there phrased "nie rein nie", matching the Hebrew negation); ritually unclean |
 | רַחֲמִים | rachamim | **barmhartigheid** | ✅ | |
@@ -135,7 +135,7 @@
 | Hebrew/Greek | Translit. | Afrikaans | Status | Notes |
 |---|---|---|---|---|
 | בָּרָא | bara | **skep** | ✅ | Used only of God; preserve distinction from *asah* |
-| עָשָׂה | asah | **maak** | ✅ | General "make"; distinguish from *bara* |
+| עָשָׂה | asah | **maak** / **verwerf** | ✅ | General "make"; distinguish from *bara*. **Context arm added 2026-12-20 (Gen 12:5):** *asah* in the sense of acquiring (people/property) → **verwerf** ("maak" would read as create/beget). Default stays **maak**. |
 | יָצַר | yatsar | **formeer** | ✅ | The potter's verb; committed 2026-05-30 (Gen 2:7, 8, 19). Distinct from *bara* (skep) and *asah* (maak). |
 | תֹהוּ וָבֹהוּ | tohu wa-bohu | **woes en leeg** | ✅ | AFR53 convention; alternatives rejected |
 | תְּהוֹם | tehom | **dieptes** / **diepwater** | ✅ | Committed 2026-06-02. "diepwater" for the primeval water-mass (Gen 1:2); "dieptes" elsewhere (Gen 7:11 *tehom rabbah* "die groot dieptes"). Pattern consistent across shipped Gen 1 & 7. |
@@ -189,7 +189,7 @@
 | יַיִן | yayin | **wyn** | ✅ | Committed 2026-06-02 (Gen 9:21); wine |
 | שָׁכַר | shakhar | **dronk word** | ✅ | Committed 2026-06-02 (Gen 9:21); become drunk |
 | עֶרְוָה | ervah | **naaktheid** | ✅ | Committed 2026-06-02 (Gen 9:22–23); nakedness |
-| עֶבֶד | eved | **slaaf** / **kneg** | ✅ | Committed 2026-06-02 (Gen 9:25–27). **Context rule** (cf. *nephesh*): **slaaf** for forced bondage/servitude — proven at Gen 9:25–27, the curse on Kanaän (*eved avadim* → "slaaf van slawe", the lowest servant); **kneg** for a servant/official or the LORD's servant. The "kneg" arm awaits its first occurrence — document there. Do not render flatly. |
+| עֶבֶד | eved | **slaaf** / **kneg** | ✅ | Committed 2026-06-02 (Gen 9:25–27). **Context rule** (cf. *nephesh*): **slaaf** for forced bondage/servitude — proven at Gen 9:25–27, the curse on Kanaän (*eved avadim* → "slaaf van slawe", the lowest servant); **kneg** for a servant/official or the LORD's servant. The "kneg" arm awaits its first occurrence — document there. Do not render flatly. Gen 12:16 (*avadim* given to Abram as property) → "slawe" (slaaf arm, confirmed 2026-12-20). |
 | גּוֹי | goy (mv. goyim) | **nasie** (mv. **nasies**) | ✅ | Committed 2026-06-07 (Gen 10:5, 20, 31, 32); nation/people. Part of the fourfold nations-formula (families/tongues/lands/nations). |
 | לָשׁוֹן | lashon | **taal** | ✅ | Committed 2026-06-07 (Gen 10:5, 20, 31); tongue/language. |
 | מִשְׁפָּחָה | mishpachah | **familie** | ✅ | Committed 2026-06-07 (Gen 10:5, 18, 20, 31, 32); clan/family. Distinct from *toledot* (geslagsregister). |
@@ -205,6 +205,13 @@
 | פּוּץ | puts | **verstrooi** | ✅ | Committed 2026-06-07 (Gen 11:4, 8, 9); scatter. One rendering throughout: the scattering the people *fear* (v.4) is what the LORD *does* (vv.8–9). |
 | בִּקְעָה | biq'ah | **vlakte** | ✅ | Committed 2026-06-07 (Gen 11:2); plain/valley. |
 | עֲקָרָה | aqarah | **onvrugbaar** | ✅ | Committed 2026-06-07 (Gen 11:30); barren. Sarai is the first of the barren matriarchs — opens the Gen 12–21 promise-tension. |
+| מוֹלֶדֶת | moledet | **geboorteland** | ✅ | Committed 2026-12-20 (Gen 12:1); birthplace/kindred. Matches 11:28 (*eretz moladeto* → "die land van sy geboorte"). Alt. "verwante" considered. |
+| רְכוּשׁ | rekhush | **besittings** | ✅ | Committed 2026-12-20 (Gen 12:5); possessions. Cognate verb *rakhash* → "bymekaarmaak". |
+| אֵלוֹן | elon | **eikeboom** | ✅ | Committed 2026-12-20 (Gen 12:6); large tree (oak/terebinth). Alt. "terpentynboom" footnoted. |
+| רָעָב | ra'av | **hongersnood** | ✅ | Committed 2026-12-20 (Gen 12:10); famine. |
+| גּוּר | gur | **as vreemdeling woon** | ✅ | Committed 2026-12-20 (Gen 12:10); sojourn, live as a resident alien without land rights. |
+| שִׁפְחָה | shifchah | **slavin** | ✅ | Committed 2026-12-20 (Gen 12:16); female slave. Paired with *eved* → slaaf. |
+| נֶגַע | nega | **plaag** | ✅ | Committed 2026-12-20 (Gen 12:17); plague/blow. Links to Ex 11:1 (footnoted). |
 
 ---
 
