@@ -298,6 +298,64 @@ carrying the distinction (11:29, 11:31, 12:4).
 
 ---
 
+## Genesis 14 — the war of the kings; Melgisedek (committed 2026-12-20)
+
+*Sinear, Elam, Sodom, Gomorra, Adma, Seboïm, Soar, Amoriete, Mamre, Lot, Abram* already registered; *Eber* (10:21) is the namesake of *ivri* → "Hebreër".
+
+### Kings and people
+
+| Hebrew | Translit. | Afrikaans | Status | First ref / notes |
+|---|---|---|---|---|
+| אַמְרָפֶל | Amrafel | **Amrafel** | ✅ | 14:1; king of Sinear |
+| אַרְיוֹךְ | Aryokh | **Arjog** | ✅ | 14:1; final *kaf* → "g" (as Lameg) |
+| כְּדָרְלָעֹמֶר | Kedorla'omer | **Kedorlaomer** | ✅ | 14:1; king of Elam |
+| תִּדְעָל | Tid'al | **Tidal** | ✅ | 14:1 |
+| בֶּרַע | Bera | **Bera** | ✅ | 14:2; king of Sodom (sounds like "in evil", footnoted) |
+| בִּרְשַׁע | Birsha | **Birsa** | ✅ | 14:2; king of Gomorra (sounds like "in wickedness") |
+| שִׁנְאָב | Shin'av | **Sinab** | ✅ | 14:2; king of Adma |
+| שֶׁמְאֵבֶר | Shem'ever | **Semeber** | ✅ | 14:2; king of Seboïm |
+| מַלְכִּי־צֶדֶק | Malki-tsedeq | **Melgisedek** | ✅ | 14:18; established form (rule 4; also NT, Heb 5–7) |
+| אֶשְׁכֹּל | Eshkol | **Eskol** | ✅ | 14:13, 24; Mamre's brother |
+| עָנֵר | Aner | **Aner** | ✅ | 14:13, 24 |
+
+### Peoples
+
+| Hebrew | Translit. | Afrikaans | Status | First ref / notes |
+|---|---|---|---|---|
+| רְפָאִים | Refa'im | **Refaïete** | ✅ | 14:5 |
+| זוּזִים | Zuzim | **Susiete** | ✅ | 14:5 |
+| אֵימִים | Emim | **Emiete** | ✅ | 14:5 |
+| חֹרִי | Chori | **Horiete** | ✅ | 14:6 |
+| עֲמָלֵקִי | Amaleqi | **Amalekiete** | ✅ | 14:7 (the region, by its later name) |
+| אֱמֹרִי (sing.) | Emori | **Amoriet** | ✅ | 14:13; a single person (Mamre). Collective → "Amoriete" (10:16; 14:7) |
+| עִבְרִי | Ivri | **Hebreër** | ✅ | 14:13; first occurrence |
+
+### Places
+
+| Hebrew | Translit. | Afrikaans | Status | First ref / notes |
+|---|---|---|---|---|
+| אֶלָּסָר | Ellasar | **Ellasar** | ✅ | 14:1 |
+| גּוֹיִם | Goyim | **Gojim** | ✅ | 14:1, 9; a kingdom's name (means "nations"; footnoted). The common noun *goy* stays "nasie" |
+| בֶּלַע | Bela | **Bela** | ✅ | 14:2, 8; = Soar |
+| עֵמֶק הַשִּׂדִּים | Emeq hasSiddim | **Siddimvallei** | ✅ | 14:3, 8, 10 |
+| יָם הַמֶּלַח | Yam hammelach | **Soutsee** | ✅ | 14:3; the Dead Sea |
+| עַשְׁתְּרֹת קַרְנַיִם | Ashterot Qarnayim | **Asterot-Karnaim** | ✅ | 14:5 |
+| הָם | Ham | **Ham** | ✅ | 14:5; *he*-initial. Distinct from Noah's son **Gam** (*Cham*, *chet*) |
+| שָׁוֵה קִרְיָתַיִם | Shaveh Qiryatayim | **Sawe-Kirjataim** | ✅ | 14:5 |
+| שֵׂעִיר | Se'ir | **Seïr** | ✅ | 14:6 |
+| אֵיל פָּארָן | El Paran | **El-Paran** | ✅ | 14:6; *El* here "terebinth", not the divine name |
+| עֵין מִשְׁפָּט | En Mishpat | **En-Mispat** | ✅ | 14:7; = Kades |
+| קָדֵשׁ | Qadesh | **Kades** | ✅ | 14:7 |
+| חַצְצֹן תָּמָר | Chatsatson Tamar | **Haseson-Tamar** | ✅ | 14:7 |
+| דָּן | Dan | **Dan** | ✅ | 14:14; the city, by its later name (Judg 18:29) |
+| חוֹבָה | Chovah | **Hoba** | ✅ | 14:15 |
+| דַּמֶּשֶׂק | Dammeseq | **Damaskus** | ✅ | 14:15; established form |
+| עֵמֶק שָׁוֵה | Emeq Shaveh | **Sawevallei** | ✅ | 14:17; = Koningsvallei |
+| עֵמֶק הַמֶּלֶךְ | Emeq hammelekh | **Koningsvallei** | ✅ | 14:17 |
+| שָׁלֵם | Shalem | **Salem** | ✅ | 14:18; established form (= Jerusalem, Ps 76:3) |
+
+---
+
 ## New Testament — people & places (John so far)
 
 | Greek | Translit. | Afrikaans | Status | First ref |

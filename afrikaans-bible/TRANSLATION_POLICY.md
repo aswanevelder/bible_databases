@@ -164,7 +164,7 @@ relevant material is translated. Flag any chapter that hits them and route to `f
 | Decision | Status | Needed before |
 |---|---|---|
 | **bara vs asah** distinction | ✅ Resolved in `GLOSSARY.md` (bara→`skep`, asah→`maak`); preserve the distinction | — (already in force) |
-| **El Shaddai / El Elyon / YHWH Tsevaot** compound divine titles | 🟡 Provisional in `GLOSSARY.md` | First chapter using them (Genesis 17 etc.) |
+| **El Shaddai / El Elyon / YHWH Tsevaot** compound divine titles | ✅ *El Elyon* → "God die Allerhoogste" (committed 2026-12-20, Gen 14). 🟡 *El Shaddai*, *YHWH Tsevaot* still provisional | *El Shaddai*: Genesis 17 |
 | **ish/ishshah wordplay** (Gen 2:23) — footnote the Hebrew pun or naturalise? | 🟡 | Resolved provisionally in genesis-02 draft notes; confirm at review |
 
 ---

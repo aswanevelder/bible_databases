@@ -25,7 +25,7 @@
 | אֱלֹהִים | Elohim | **God** | ✅ | Generic; plural form, singular meaning |
 | אֵל | El | **God** | ✅ | Singular generic |
 | אֵל שַׁדַּי | El Shaddai | **God die Almagtige** | 🟡 | Or transliterate "El Sjaddai"? |
-| אֵל עֶלְיוֹן | El Elyon | **God die Allerhoogste** | 🟡 | |
+| אֵל עֶלְיוֹן | El Elyon | **God die Allerhoogste** | ✅ | Committed 2026-12-20 at its first use (Gen 14:18–20, 22). *YHWH El Elyon* (14:22) → "die HERE, God die Allerhoogste". Transliteration "El Eljon" rejected: it follows the *El* → God rule and needs no footnote. |
 | יהוה צְבָאוֹת | YHWH Tsevaot | **HERE van die leërskare** | 🟡 | AFR53: "HERE van die leërskare" |
 | θεός | theos | **God** | ✅ | |
 | κύριος | kurios | **Here** | ✅ | Referring to God or Jesus |
@@ -189,7 +189,7 @@
 | יַיִן | yayin | **wyn** | ✅ | Committed 2026-06-02 (Gen 9:21); wine |
 | שָׁכַר | shakhar | **dronk word** | ✅ | Committed 2026-06-02 (Gen 9:21); become drunk |
 | עֶרְוָה | ervah | **naaktheid** | ✅ | Committed 2026-06-02 (Gen 9:22–23); nakedness |
-| עֶבֶד | eved | **slaaf** / **kneg** | ✅ | Committed 2026-06-02 (Gen 9:25–27). **Context rule** (cf. *nephesh*): **slaaf** for forced bondage/servitude — proven at Gen 9:25–27, the curse on Kanaän (*eved avadim* → "slaaf van slawe", the lowest servant); **kneg** for a servant/official or the LORD's servant. The "kneg" arm awaits its first occurrence — document there. Do not render flatly. Gen 12:16 (*avadim* given to Abram as property) → "slawe" (slaaf arm, confirmed 2026-12-20). |
+| עֶבֶד | eved | **slaaf** / **kneg** | ✅ | Committed 2026-06-02 (Gen 9:25–27). **Context rule** (cf. *nephesh*): **slaaf** for forced bondage/servitude — proven at Gen 9:25–27, the curse on Kanaän (*eved avadim* → "slaaf van slawe", the lowest servant); **kneg** for a servant/official or the LORD's servant. The "kneg" arm debuts at Gen 14:15 (*avadav*, Abram's armed household men) → **knegte** (committed 2026-12-20). Do not render flatly. Gen 12:16 (*avadim* given to Abram as property) → "slawe" (slaaf arm, confirmed 2026-12-20). |
 | גּוֹי | goy (mv. goyim) | **nasie** (mv. **nasies**) | ✅ | Committed 2026-06-07 (Gen 10:5, 20, 31, 32); nation/people. Part of the fourfold nations-formula (families/tongues/lands/nations). |
 | לָשׁוֹן | lashon | **taal** | ✅ | Committed 2026-06-07 (Gen 10:5, 20, 31); tongue/language. |
 | מִשְׁפָּחָה | mishpachah | **familie** | ✅ | Committed 2026-06-07 (Gen 10:5, 18, 20, 31, 32); clan/family. Distinct from *toledot* (geslagsregister). |
@@ -221,6 +221,18 @@
 | תְּחִלָּה | techillah | **aanvanklik** | ✅ | Committed 2026-12-20 (Gen 13:3). Distinct from *bereshit* (begin, 1:1) and *rishonah* (die eerste keer, 13:4). |
 | עוֹלָם | olam | **ewig** (*ad/le-olam* → **vir ewig**) | ✅ | Committed 2026-12-20 (Gen 13:15; as 3:22, 9:12, 16 "ewige"). |
 | הִתְהַלֵּךְ | hithallekh | **wandel** | ✅ | Committed 2026-12-20 (Gen 13:17; as 5:22, 24; 6:9). |
+| קָנָה / קֹנֶה | qanah / qoneh | **verkry** / **Eienaar** | ✅ | Committed 2026-12-20. Verb → "verkry" (Gen 4:1); the divine title *qoneh shamayim va'arets* → **"Eienaar van hemel en aarde"** (Gen 14:19, 22). "Skepper" footnoted, not used, to keep "skep" for *bara*. |
+| מִלְחָמָה | milchamah | **oorlog** | ✅ | Committed 2026-12-20 (Gen 14:2, 8). |
+| עֵמֶק | emeq | **vallei** | ✅ | Committed 2026-12-20 (Gen 14:3, 8, 10, 17). Distinct from *biq'ah* (vlakte) and *kikkar* (streek). |
+| מִדְבָּר | midbar | **woestyn** | ✅ | Committed 2026-12-20 (Gen 14:6). |
+| נָכָה (hifil) | hikkah | **verslaan** | ✅ | Committed 2026-12-20 (Gen 14:5, 7, 15, 17). |
+| רָדַף | radaf | **agtervolg** | ✅ | Committed 2026-12-20 (Gen 14:14–15). |
+| מָרַד | marad | **in opstand kom** | ✅ | Committed 2026-12-20 (Gen 14:4). |
+| פָּלִיט | palit | **ontvlugte** | ✅ | Committed 2026-12-20 (Gen 14:13). |
+| עִבְרִי | ivri | **Hebreër** | ✅ | Committed 2026-12-20 (Gen 14:13, first occurrence); linked to Eber (10:21). |
+| בַּעֲלֵי בְרִית | ba'alei berit | **verbondsgenote** | ✅ | Committed 2026-12-20 (Gen 14:13); keeps *berit* → verbond visible. |
+| צַר | tsar | **teëstander** | ✅ | Committed 2026-12-20 (Gen 14:20). Distinct from *oyev* (vyand), not yet met. |
+| מַעֲשֵׂר | ma'aser | **tiende** | ✅ | Committed 2026-12-20 (Gen 14:20). |
 
 ---
 

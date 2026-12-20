@@ -47,3 +47,10 @@ shared formulas should match: "Sê tog jy is my suster" / "Sy is my suster" (12:
 The promise "jou nageslag ... soos die stof van die aarde" (*ka'afar ha'arets*) recurs to Jacob at
 28:14. Use the same wording there ("soos die stof van die aarde").
 
+### Gen 14:17–20 ↔ Heb 7:1–4 (and Ps 110:4) — 🟡 (later passages not yet translated)
+
+Hebrews 7:1–2 retells the meeting with Melgisedek. Match our wording: "Melgisedek, koning van Salem",
+"priester van God die Allerhoogste", "die Koningsvallei"-context, and "'n tiende van alles". Note that
+Gen 14:20 leaves the giver of the tithe unnamed ("En hy het vir hom ..."), while Heb 7:2, 4 names Abram;
+footnote at Hebrews. Ps 110:4 ("priester ... volgens die orde van Melgisedek") must use "Melgisedek".
+
