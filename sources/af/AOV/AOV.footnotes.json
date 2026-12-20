@@ -1853,7 +1853,7 @@
             "verse_end": null,
             "type": "translator",
             "marker": null,
-            "text": "**Proper-name renderings (per `PROPER_NAMES.md`-beleid).** - *Reeds geregistreer (Gen 10):* Sem, Arpagsad (*Arpakhshad*), Selag (*Shelach*), Eber, Peleg; Kanaän. - *Nuut, getranslitereer:* **Reü** (*Re'u*), **Serug** (*Serug*), **Nahor** (*Nachor*; chet → \"h\", soos Hul/Havila), **Terag** (*Terach*; finale chet → \"g\", soos Selag/Jerag/Metúsalag), **Haran** (persoon, *Haran* הָרָן, met *he*), **Charan** (plek, *Charan* חָרָן, met *chet* — sien onder), **Lot**, **Milka** (*Milkah*), **Jiska** (*Yiskah*; yod → \"J\"). - *Nuut, gevestigde vorms:* **Abram** (*Avram*; nog nié Abraham nie, eers 17:5), **Sarai** (*Saray*; nog nié Sara nie, eers 17:15), **Ur** (*Ur*), **Chaldeërs** (*Kasdim*; die gevestigde, effens anachronistiese vorm)."
+            "text": "**Proper-name renderings (per `PROPER_NAMES.md`-beleid).** - *Reeds geregistreer (Gen 10):* Sem, Arpagsad (*Arpakhshad*), Selag (*Shelach*), Eber, Peleg; Kanaän. - *Nuut, getranslitereer:* **Reü** (*Re'u*), **Serug** (*Serug*), **Nahor** (*Nachor*; chet → \"h\", soos Hul/Havila), **Terag** (*Terach*; finale chet → \"g\", soos Selag/Jerag/Metúsalag), **Haran** (persoon, *Haran* הָרָן, met *he*), **Haran** (plek, *Charan* חָרָן, met *chet* — sien onder), **Lot**, **Milka** (*Milkah*), **Jiska** (*Yiskah*; yod → \"J\"). - *Nuut, gevestigde vorms:* **Abram** (*Avram*; nog nié Abraham nie, eers 17:5), **Sarai** (*Saray*; nog nié Sara nie, eers 17:15), **Ur** (*Ur*), **Chaldeërs** (*Kasdim*; die gevestigde, effens anachronistiese vorm)."
         },
         {
             "book": "Genesis",
@@ -2042,7 +2042,7 @@
             "verse_end": 32,
             "type": "translator",
             "marker": null,
-            "text": "**Verses 26–32 — Haran (persoon, הָרָן) vs Charan (plek, חָרָן) — opgelos by hersiening 2026-06-07.** Die bron **onderskei** hulle (beginletter *he* vs *chet*). **Besluit: die persoon bly \"Haran\"; die plek word \"Charan\"** — reël 2 (verskillende bron → verskillende weergawe) word sigbaar in die lyf geëerbiedig, en die *chet* → \"H\"-konvensie word vir hierdie een pleknaam doelbewus afgewyk. Body vv.31–32 en voetnote (11:29, 31) dienooreenkomstig aangepas."
+            "text": "**Verses 26–32 — Haran (persoon, הָרָן) en Haran (stad, חָרָן) — hersien 2026-12-20.** Die bron **onderskei** hulle (beginletter *he* teenoor *chet*). By die hersiening van 2026-06-07 is die stad \"Charan\" gespel om die onderskeid in die lyf te wys. **Op 2026-12-20 herroep:** die stad is weer **\"Haran\"**, die gevestigde vorm. Dit volg ook die projek se gewone *chet* → \"H\"-konvensie (Henog, Havila, Nahor). Die persoon en die stad word nou dieselfde gespel; die voetnote (11:29, 31) dra die onderskeid, nie die spelling nie. Dit is 'n gedokumenteerde uitsondering op reël 2 (verskillende bron → verskillende weergawe)."
         },
         {
             "book": "Genesis",
@@ -2069,7 +2069,7 @@
             "verse_end": null,
             "type": "reader",
             "marker": "a",
-            "text": "Haran hier is Abram se broer (v.26), die vader van Milka en Jiska — te onderskei van die plek Charan (vv.31–32), wat in Hebreeus met 'n ander beginletter geskryf word (die persoon *Haran*, הָרָן, met *he*; die plek *Charan*, חָרָן, met *chet*)."
+            "text": "Haran hier is Abram se broer (v.26), die vader van Milka en Jiska — te onderskei van die stad Haran (vv.31–32). In Afrikaans word albei \"Haran\" gespel, maar in Hebreeus begin hulle met verskillende letters (die persoon *Haran*, הָרָן, met *he*; die stad *Charan*, חָרָן, met *chet*)."
         },
         {
             "book": "Genesis",
@@ -2096,7 +2096,7 @@
             "verse_end": null,
             "type": "reader",
             "marker": "a",
-            "text": "\"Charan\" is die plek (חָרָן, met *chet*), 'n stad in Aram-Naharaim — te onderskei van Haran die persoon (הָרָן, met *he*, v.26). \"saam met hulle uitgetrek\": die Masoretiese teks lees \"hulle het ... uitgetrek\"; die Septuagint en die Samaritaanse Pentateug lees \"hy [Terag] het hulle uitgelei\"."
+            "text": "\"Haran\" is hier die stad (*Charan*, חָרָן, met *chet*) in Aram-Naharaim — te onderskei van Haran die persoon, Abram se broer (הָרָן, met *he*, vv.26–29). \"saam met hulle uitgetrek\": die Masoretiese teks lees \"hulle het ... uitgetrek\"; die Septuagint en die Samaritaanse Pentateug lees \"hy [Terag] het hulle uitgelei\"."
         },
         {
             "book": "Genesis",
@@ -2132,7 +2132,7 @@
             "verse_end": null,
             "type": "translator",
             "marker": null,
-            "text": "**Proper-name renderings.** *Reeds geregistreer:* Abram, Sarai, Lot, Charan, Kanaän, Kanaäniete, Egipte. *Nuut:* **Sigem** (*Shekhem*), **More** (*Moreh*), **Bet-El** (*Beit-El*), **Ai** (*ha-Ai*), **Negev** (*Negev*), **Farao** (*Par'oh*, titel), **Egiptenare** (*Mitsrim*)."
+            "text": "**Proper-name renderings.** *Reeds geregistreer:* Abram, Sarai, Lot, Haran (stad), Kanaän, Kanaäniete, Egipte. *Nuut:* **Sigem** (*Shekhem*), **More** (*Moreh*), **Bet-El** (*Beit-El*), **Ai** (*ha-Ai*), **Negev** (*Negev*), **Farao** (*Par'oh*, titel), **Egiptenare** (*Mitsrim*)."
         },
         {
             "book": "Genesis",
@@ -2240,7 +2240,7 @@
             "verse_end": null,
             "type": "reader",
             "marker": "a",
-            "text": "\"gespreek\" (*dibber*) — 'n ander werkwoord as \"gesê\" (*amar*) in v.1. Abram is 75 jaar oud. As Abram gebore is toe Terag 70 was (11:26), was Terag 145 toe Abram vertrek het en sou hy nog 60 jaar leef; 11:32 vertel sy dood dus vooruit. Handelinge 7:4 laat Abram eers ná Terag se dood vertrek."
+            "text": "\"Haran\" is die stad (*Charan*, חָרָן), nie Abram se broer Haran nie (11:26–28). \"gespreek\" (*dibber*) — 'n ander werkwoord as \"gesê\" (*amar*) in v.1. Abram is 75 jaar oud. As Abram gebore is toe Terag 70 was (11:26), was Terag 145 toe Abram vertrek het en sou hy nog 60 jaar leef; 11:32 vertel sy dood dus vooruit. Handelinge 7:4 laat Abram eers ná Terag se dood vertrek."
         },
         {
             "book": "Genesis",
@@ -2258,7 +2258,7 @@
             "verse_end": null,
             "type": "reader",
             "marker": "a",
-            "text": "\"die mense\" (*ha-nefesh*, lett. \"die lewe/siel\", hier kollektief vir persone) — bediendes en huislede wat hulle in Charan \"gemaak\" (*asu*), d.w.s. verwerf het. \"besittings ... bymekaargemaak\" (*rekhush ... rakhashu*) — dieselfde wortel. \"uitgetrek om na die land Kanaän te gaan\" herhaal 11:31 woordeliks; maar waar Terag net \"tot by Charan gekom\" het, kom Abram \"in die land Kanaän aan\"."
+            "text": "\"die mense\" (*ha-nefesh*, lett. \"die lewe/siel\", hier kollektief vir persone) — bediendes en huislede wat hulle in Haran \"gemaak\" (*asu*), d.w.s. verwerf het. \"besittings ... bymekaargemaak\" (*rekhush ... rakhashu*) — dieselfde wortel. \"uitgetrek om na die land Kanaän te gaan\" herhaal 11:31 woordeliks; maar waar Terag net \"tot by Haran gekom\" het, kom Abram \"in die land Kanaän aan\"."
         },
         {
             "book": "Genesis",
@@ -2267,7 +2267,7 @@
             "verse_end": null,
             "type": "translator",
             "marker": null,
-            "text": "**Verse 5 — *ha-nefesh asher asu* (opgelos by hersiening 2026-12-20).** Twee glossariumkwessies: - *nefesh* (kollektief, persone) → **\"die mense\"**. Nie een van die gevestigde vorme (\"lewende wese\" / \"lewe\" / \"siel\") pas nie: \"lewende wesens\" laat aan diere dink. Nuwe konteksreël vir *nephesh* in `GLOSSARY.md`. - *asah* → **\"verwerf\"** wyk af van die vaste *asah* → \"maak\". \"die mense wat hulle in Charan gemaak het\" sou in Afrikaans \"geskep/verwek\" beteken, nie \"verwerf\" nie. Nuwe konteksreël: *asah* in die sin van verkryging → \"verwerf\". In v.2 bly *asah* → \"maak\" (\"'n groot nasie maak\"). *rekhush … rakhashu* → \"besittings … bymekaargemaak\" (die stamherhaling gevoetnoot)."
+            "text": "**Verse 5 — *ha-nefesh asher asu* (opgelos by hersiening 2026-12-20).** Twee glossariumkwessies: - *nefesh* (kollektief, persone) → **\"die mense\"**. Nie een van die gevestigde vorme (\"lewende wese\" / \"lewe\" / \"siel\") pas nie: \"lewende wesens\" laat aan diere dink. Nuwe konteksreël vir *nephesh* in `GLOSSARY.md`. - *asah* → **\"verwerf\"** wyk af van die vaste *asah* → \"maak\". \"die mense wat hulle in Haran gemaak het\" sou in Afrikaans \"geskep/verwek\" beteken, nie \"verwerf\" nie. Nuwe konteksreël: *asah* in die sin van verkryging → \"verwerf\". In v.2 bly *asah* → \"maak\" (\"'n groot nasie maak\"). *rekhush … rakhashu* → \"besittings … bymekaargemaak\" (die stamherhaling gevoetnoot)."
         },
         {
             "book": "Genesis",
@@ -2276,7 +2276,7 @@
             "verse_end": null,
             "type": "translator",
             "marker": null,
-            "text": "**Verse 5 — die 11:31-eggo.** *lalekhet artsah kena'an* → \"om na die land Kanaän te gaan\", woord vir woord soos 11:31. *vayyavo'u artsah kena'an* → \"in die land Kanaän aangekom\". Terag het net \"tot by Charan gekom\" (*vayyavo'u ad-Charan*). Voetnoot."
+            "text": "**Verse 5 — die 11:31-eggo.** *lalekhet artsah kena'an* → \"om na die land Kanaän te gaan\", woord vir woord soos 11:31. *vayyavo'u artsah kena'an* → \"in die land Kanaän aangekom\". Terag het net \"tot by Haran gekom\" (*vayyavo'u ad-Charan*). Voetnoot."
         },
         {
             "book": "Genesis",

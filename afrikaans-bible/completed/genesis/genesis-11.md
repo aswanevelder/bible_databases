@@ -72,9 +72,9 @@
 
 **30** En Sarai was onvrugbaar; sy het geen kind gehad nie.
 
-**31** En Terag het sy seun Abram, en Lot, die seun van Haran, sy kleinseun, en Sarai, sy skoondogter, die vrou van sy seun Abram, geneem; en hulle het saam met hulle uit Ur van die Chaldeërs uitgetrek om na die land Kanaän te gaan, en hulle het tot by Charan gekom en daar gaan woon.
+**31** En Terag het sy seun Abram, en Lot, die seun van Haran, sy kleinseun, en Sarai, sy skoondogter, die vrou van sy seun Abram, geneem; en hulle het saam met hulle uit Ur van die Chaldeërs uitgetrek om na die land Kanaän te gaan, en hulle het tot by Haran gekom en daar gaan woon.
 
-**32** En die dae van Terag was 205 jaar, en Terag het in Charan gesterf.
+**32** En die dae van Terag was 205 jaar, en Terag het in Haran gesterf.
 
 ---
 
@@ -92,9 +92,9 @@
 - 11:10 | "geslagsregister" (*toledot*) — die Sem-lyn van die watervloed tot Abram. Die struktuur weerklink Genesis 5, maar sonder die "en hy het gesterf"-formule en sonder 'n totale leeftyd.
 - 11:26 | Abram word eerste genoem, nie noodwendig as die oudste nie. Sy naam word later Abraham (17:5); Sarai word Sara (17:15).
 - 11:28 | "voor die oë van Terag, sy vader" — Haran sterf tydens sy vader se leeftyd. "Ur van die Chaldeërs" (*Ur Kasdim*): "Chaldeërs" is die later gevestigde naam vir die *Kasdim*.
-- 11:29 | Haran hier is Abram se broer (v.26), die vader van Milka en Jiska — te onderskei van die plek Charan (vv.31–32), wat in Hebreeus met 'n ander beginletter geskryf word (die persoon *Haran*, הָרָן, met *he*; die plek *Charan*, חָרָן, met *chet*).
+- 11:29 | Haran hier is Abram se broer (v.26), die vader van Milka en Jiska — te onderskei van die stad Haran (vv.31–32). In Afrikaans word albei "Haran" gespel, maar in Hebreeus begin hulle met verskillende letters (die persoon *Haran*, הָרָן, met *he*; die stad *Charan*, חָרָן, met *chet*).
 - 11:30 | "onvrugbaar" (*aqarah*) — die eerste van die onvrugbare aartsmoeders; dit span die hele Abraham-vertelling op.
-- 11:31 | "Charan" is die plek (חָרָן, met *chet*), 'n stad in Aram-Naharaim — te onderskei van Haran die persoon (הָרָן, met *he*, v.26). "saam met hulle uitgetrek": die Masoretiese teks lees "hulle het ... uitgetrek"; die Septuagint en die Samaritaanse Pentateug lees "hy [Terag] het hulle uitgelei".
+- 11:31 | "Haran" is hier die stad (*Charan*, חָרָן, met *chet*) in Aram-Naharaim — te onderskei van Haran die persoon, Abram se broer (הָרָן, met *he*, vv.26–29). "saam met hulle uitgetrek": die Masoretiese teks lees "hulle het ... uitgetrek"; die Septuagint en die Samaritaanse Pentateug lees "hy [Terag] het hulle uitgelei".
 
 ---
 
@@ -119,12 +119,12 @@
 
 **Proper-name renderings (per `PROPER_NAMES.md`-beleid).**
 - *Reeds geregistreer (Gen 10):* Sem, Arpagsad (*Arpakhshad*), Selag (*Shelach*), Eber, Peleg; Kanaän.
-- *Nuut, getranslitereer:* **Reü** (*Re'u*), **Serug** (*Serug*), **Nahor** (*Nachor*; chet → "h", soos Hul/Havila), **Terag** (*Terach*; finale chet → "g", soos Selag/Jerag/Metúsalag), **Haran** (persoon, *Haran* הָרָן, met *he*), **Charan** (plek, *Charan* חָרָן, met *chet* — sien onder), **Lot**, **Milka** (*Milkah*), **Jiska** (*Yiskah*; yod → "J").
+- *Nuut, getranslitereer:* **Reü** (*Re'u*), **Serug** (*Serug*), **Nahor** (*Nachor*; chet → "h", soos Hul/Havila), **Terag** (*Terach*; finale chet → "g", soos Selag/Jerag/Metúsalag), **Haran** (persoon, *Haran* הָרָן, met *he*), **Haran** (plek, *Charan* חָרָן, met *chet* — sien onder), **Lot**, **Milka** (*Milkah*), **Jiska** (*Yiskah*; yod → "J").
 - *Nuut, gevestigde vorms:* **Abram** (*Avram*; nog nié Abraham nie, eers 17:5), **Sarai** (*Saray*; nog nié Sara nie, eers 17:15), **Ur** (*Ur*), **Chaldeërs** (*Kasdim*; die gevestigde, effens anachronistiese vorm).
 
 **Verse 22, 26 — Nahor × 2 (identies → identies).** *Nachor* is sowel Serug se seun (v.22, Abram se oupa) as Abram se broer (v.26): dieselfde Hebreeus, dus dieselfde "Nahor" — twee persone, een vorm (reël 1). Geen voetnoot in die lyf nodig nie; hier gedokumenteer.
 
-**Verses 26–32 — Haran (persoon, הָרָן) vs Charan (plek, חָרָן) — opgelos by hersiening 2026-06-07.** Die bron **onderskei** hulle (beginletter *he* vs *chet*). **Besluit: die persoon bly "Haran"; die plek word "Charan"** — reël 2 (verskillende bron → verskillende weergawe) word sigbaar in die lyf geëerbiedig, en die *chet* → "H"-konvensie word vir hierdie een pleknaam doelbewus afgewyk. Body vv.31–32 en voetnote (11:29, 31) dienooreenkomstig aangepas.
+**Verses 26–32 — Haran (persoon, הָרָן) en Haran (stad, חָרָן) — hersien 2026-12-20.** Die bron **onderskei** hulle (beginletter *he* teenoor *chet*). By die hersiening van 2026-06-07 is die stad "Charan" gespel om die onderskeid in die lyf te wys. **Op 2026-12-20 herroep:** die stad is weer **"Haran"**, die gevestigde vorm. Dit volg ook die projek se gewone *chet* → "H"-konvensie (Henog, Havila, Nahor). Die persoon en die stad word nou dieselfde gespel; die voetnote (11:29, 31) dra die onderskeid, nie die spelling nie. Dit is 'n gedokumenteerde uitsondering op reël 2 (verskillende bron → verskillende weergawe).
 
 **Verse 24, 32 — Terag (bevestig by hersiening 2026-06-07).** "Terag" volg die projek se finale-guttuaal-→-"g"-konvensie (Selag/Jerag/Metúsalag); die gevestigde AFR-vorm "Tera" is oorweeg en verwerp ten gunste van stelsel-konsekwentheid.
 
@@ -155,7 +155,7 @@
 
 *Sem-lyn (vv.10–26):* **Reü** (*Re'u*), **Serug**, **Nahor** (*Nachor* — also Abram's brother, v.26; same name, two people), **Terag** (*Terach*; final chet→g, confirmed at review over established "Tera"). (Sem, Arpagsad, Selag, Eber, Peleg already registered, Gen 10.)
 
-*Terag-lyn (vv.27–32):* **Abram** (*Avram*; → Abraham at 17:5), **Haran** (person, *Haran* הָרָן, *he*), **Lot**, **Sarai** (*Saray*; → Sara at 17:15), **Milka** (*Milkah*), **Jiska** (*Yiskah*); places **Ur** (*Ur*), **Charan** (place, *Charan* חָרָן, *chet* — distinct from Haran the person, resolved at review), people **Chaldeërs** (*Kasdim*).
+*Terag-lyn (vv.27–32):* **Abram** (*Avram*; → Abraham at 17:5), **Haran** (person, *Haran* הָרָן, *he*), **Lot**, **Sarai** (*Saray*; → Sara at 17:15), **Milka** (*Milkah*), **Jiska** (*Yiskah*); places **Ur** (*Ur*), **Haran** (place, *Charan* חָרָן, *chet* — same spelling as Haran the person since 2026-12-20; the footnotes carry the distinction), people **Chaldeërs** (*Kasdim*).
 
 ---
 
@@ -170,8 +170,8 @@
 5. **Untranslated theological/literary loading** — Footnoted (nothing hidden): the Babel/*balal* pun, the *puts* irony (feared vs enacted), the "neerdaal" irony, the *shem* ↔ 12:2 link, the divine plural "Ons", the brick/bitumen wordplays, the *aqarah* matriarch-theme, and the *Ur Kasdim* anachronism.
 
 **Decisions resolved at human review (2026-06-07):**
-1. **Haran (persoon, הָרָן) vs Charan (plek, חָרָן)** → person stays **"Haran"**, place becomes **"Charan"** (rule 2 honoured in the body; chet→H waived for this one placename). Body vv.31–32 + footnotes 11:29, 31 updated.
+1. **Haran (persoon, הָרָן) vs Haran (plek, חָרָן)** → at the 2026-06-07 review the place became "Charan"; **reversed 2026-12-20**: the place is **"Haran"** again (established form, normal chet→H), and footnotes 11:29, 31 carry the distinction.
 2. **Terag** confirmed (system-consistent final chet→g, over established "Tera").
 3. **sefah → "taal"** confirmed (both *sefah* and *lashon* → "taal"; distinction carried by footnote 11:1).
 
-Otherwise: **human-reviewed, ready to promote.** Glossary terms (10) and proper names (Reü, Serug, Nahor, Terag, Abram, Haran, Lot, Sarai, Milka, Jiska, Ur, Chaldeërs, Charan) to be committed at promotion.
+Otherwise: **human-reviewed, ready to promote.** Glossary terms (10) and proper names (Reü, Serug, Nahor, Terag, Abram, Haran, Lot, Sarai, Milka, Jiska, Ur, Chaldeërs, Haran [place]) to be committed at promotion.

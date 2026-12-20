@@ -243,7 +243,7 @@ The Shem genealogy (vv. 10–26) and the start of the Terah/Abram cycle (vv. 27�
 | נָחוֹר | Nachor | **Nahor** | ✅ | 11:22 (Serug's son) **and** 11:26 (Abram's brother) — same name, two people; render identically |
 | תֶּרַח | Terach | **Terag** | ✅ | 11:24; final chet → "g" (as Selag/Jerag/Metúsalag). Established "Tera" considered and rejected for system-consistency (review 2026-06-07) |
 | אַבְרָם | Avram | **Abram** | ✅ | 11:26; established form. Renamed **Abraham** at 17:5 — keep "Abram" until then |
-| הָרָן | Haran | **Haran** | ✅ | 11:26; Abram's brother, Lot's father (*he*-initial). Distinct from the place *Charan* (*chet*) — see crux |
+| הָרָן | Haran | **Haran** | ✅ | 11:26; Abram's brother, Lot's father (*he*-initial). Same spelling as the city (*Charan*, *chet*) since 2026-12-20 — see crux |
 | לוֹט | Lot | **Lot** | ✅ | 11:27; established form |
 | שָׂרַי | Saray | **Sarai** | ✅ | 11:29; established form. Renamed **Sara** at 17:15 — keep "Sarai" until then |
 | מִלְכָּה | Milkah | **Milka** | ✅ | 11:29; daughter of Haran |
@@ -255,21 +255,22 @@ The Shem genealogy (vv. 10–26) and the start of the Terah/Abram cycle (vv. 27�
 |---|---|---|---|---|
 | אוּר | Ur | **Ur** | ✅ | 11:28, 31; *Ur Kasdim* "Ur van die Chaldeërs" |
 | כַּשְׂדִּים | Kasdim | **Chaldeërs** | ✅ | 11:28, 31; established (mildly anachronistic) form of the *Kasdim* |
-| חָרָן | Charan | **Charan** | ✅ | 11:31, 32; the city in Aram-Naharaim. *chet*-initial — see crux |
+| חָרָן | Charan | **Haran** | ✅ | 11:31, 32; 12:4, 5; the city in Aram-Naharaim. *chet*-initial. Was "Charan" 2026-06-07 → **"Haran" 2026-12-20** — see crux |
 
-### Crux — Haran (person) vs Charan (place)
+### Crux — Haran (person) vs Haran (place)
 
-The brother **הָרָן** (*he*, 11:26–28) and the city **חָרָן** (*chet*, 11:31–32) are **different Hebrew
-words**, so rule 2 (distinct source → distinct rendering) applies. **Resolved at review 2026-06-07:**
-person → **Haran**, place → **Charan**. The project's *chet* → "H" transliteration (Henog/Havila) is
-**deliberately waived** for this one placename so the distinction is visible in the body, not buried in
-a footnote. Footnoted at 11:29, 31.
+The brother **הָרָן** (*he*, 11:26–28) and the city **חָרָן** (*chet*, 11:31–32; 12:4–5) are **different
+Hebrew words**. At the 2026-06-07 review the city was spelled **Charan** so rule 2 (distinct source →
+distinct rendering) showed in the body. **Reversed 2026-12-20 (project owner):** the city is **Haran**,
+the established form, which also follows the normal *chet* → "H" convention (Henog, Havila, Nahor).
+Person and city now share one spelling: a **documented exception to rule 2**, with the footnotes
+carrying the distinction (11:29, 11:31, 12:4).
 
 ---
 
 ## Genesis 12 — the call of Abram + Abram in Egypt (committed 2026-12-20)
 
-*Abram, Sarai, Lot, Charan, Kanaän, Kanaäniete* already registered (Gen 10–11). The country *Mitsrayim* → **Egipte** (see the Misraim/Egipte crux, Gen 10).
+*Abram, Sarai, Lot, Haran (city), Kanaän, Kanaäniete* already registered (Gen 10–11). The country *Mitsrayim* → **Egipte** (see the Misraim/Egipte crux, Gen 10).
 
 | Hebrew | Translit. | Afrikaans | Status | First ref / notes |
 |---|---|---|---|---|

@@ -14,9 +14,9 @@
 
 **3** En Ek sal dié seën wat jou seën, en wie jou gering ag, sal Ek vervloek; en in jou sal al die families van die grond geseën word."
 
-**4** En Abram het gegaan soos die HERE met hom gespreek het, en Lot het saam met hom gegaan. En Abram was 75 jaar oud toe hy uit Charan uitgetrek het.
+**4** En Abram het gegaan soos die HERE met hom gespreek het, en Lot het saam met hom gegaan. En Abram was 75 jaar oud toe hy uit Haran uitgetrek het.
 
-**5** En Abram het Sarai, sy vrou, en Lot, sy broer se seun, en al hulle besittings wat hulle bymekaargemaak het, en die mense wat hulle in Charan verwerf het, geneem; en hulle het uitgetrek om na die land Kanaän te gaan, en hulle het in die land Kanaän aangekom.
+**5** En Abram het Sarai, sy vrou, en Lot, sy broer se seun, en al hulle besittings wat hulle bymekaargemaak het, en die mense wat hulle in Haran verwerf het, geneem; en hulle het uitgetrek om na die land Kanaän te gaan, en hulle het in die land Kanaän aangekom.
 
 **6** En Abram het deur die land getrek tot by die plek Sigem, tot by die eikeboom van More. En die Kanaäniete was toe in die land.
 
@@ -59,8 +59,8 @@
 - 12:1 | "Gaan weg" (*lekh-lekha*) — lett. "gaan vir jou"; dieselfde ongewone uitdrukking kom net weer voor by die offer van Isak (22:2). "geboorteland" (*moledet*) — kan ook "verwante/familiekring" beteken; vgl. 11:28. Die drie stappe — land, geboorteland, vaderhuis — gaan van wyd na naby.
 - 12:2 | "naam ... groot maak" (*shem*) — teenoor 11:4, waar die mense vir hulleself 'n naam wou maak; hier maak God Abram se naam groot. "en wees 'n seën!" — die Hebreeus is 'n bevelsvorm (*vehyeh*); na die voorafgaande beloftes kan dit ook as gevolg gelees word: "sodat jy 'n seën sal wees". Die wortel "seën" (*brk*) kom vyf keer in vv.2–3 voor.
 - 12:3 | "gering ag ... vervloek" — twee verskillende Hebreeuse werkwoorde: *mekallelkha* (van *qalal*, "gering ag", ook "vervloek") en *a'or* (van *arar*, die swaar vloekwoord van 3:14, 17). Wie Abram gering ag, kry die swaarder vloek. "dié wat jou seën" is meervoud; "wie jou gering ag" is enkelvoud. "geseën word" (*nivrekhu*, niphal) — kan ook refleksief verstaan word: "sal hulleself seën" (22:18 en 26:4 gebruik die hitpael). "die grond" (*adamah*) — dieselfde woord as die vervloekte grond van 3:17 en 5:29: die seën bereik die grond wat onder die vloek lê. Aangehaal in Galasiërs 3:8.
-- 12:4 | "gespreek" (*dibber*) — 'n ander werkwoord as "gesê" (*amar*) in v.1. Abram is 75 jaar oud. As Abram gebore is toe Terag 70 was (11:26), was Terag 145 toe Abram vertrek het en sou hy nog 60 jaar leef; 11:32 vertel sy dood dus vooruit. Handelinge 7:4 laat Abram eers ná Terag se dood vertrek.
-- 12:5 | "die mense" (*ha-nefesh*, lett. "die lewe/siel", hier kollektief vir persone) — bediendes en huislede wat hulle in Charan "gemaak" (*asu*), d.w.s. verwerf het. "besittings ... bymekaargemaak" (*rekhush ... rakhashu*) — dieselfde wortel. "uitgetrek om na die land Kanaän te gaan" herhaal 11:31 woordeliks; maar waar Terag net "tot by Charan gekom" het, kom Abram "in die land Kanaän aan".
+- 12:4 | "Haran" is die stad (*Charan*, חָרָן), nie Abram se broer Haran nie (11:26–28). "gespreek" (*dibber*) — 'n ander werkwoord as "gesê" (*amar*) in v.1. Abram is 75 jaar oud. As Abram gebore is toe Terag 70 was (11:26), was Terag 145 toe Abram vertrek het en sou hy nog 60 jaar leef; 11:32 vertel sy dood dus vooruit. Handelinge 7:4 laat Abram eers ná Terag se dood vertrek.
+- 12:5 | "die mense" (*ha-nefesh*, lett. "die lewe/siel", hier kollektief vir persone) — bediendes en huislede wat hulle in Haran "gemaak" (*asu*), d.w.s. verwerf het. "besittings ... bymekaargemaak" (*rekhush ... rakhashu*) — dieselfde wortel. "uitgetrek om na die land Kanaän te gaan" herhaal 11:31 woordeliks; maar waar Terag net "tot by Haran gekom" het, kom Abram "in die land Kanaän aan".
 - 12:6 | "eikeboom van More" (*elon moreh*) — *elon* is 'n groot boom (eik of terpentyn); *moreh* beteken "onderwyser" of "orakelgewer", daarom waarskynlik 'n heilige plek. "Sigem" (*Shekhem*) — later 'n sleutelplek (hfst. 34; Josua 24). "die Kanaäniete was toe in die land" — Hebreeus enkelvoud-kollektief (*ha-Kena'ani*); die opmerking plaas die belofte van v.7 teen die agtergrond van die bestaande bewoners.
 - 12:7 | "verskyn" (*vayyera*) — die eerste keer in Genesis dat die HERE aan iemand "verskyn". "nageslag" (*zera*, enkelvoud) — Paulus bou daarop in Galasiërs 3:16. Hier word die *land* vir die eerste keer uitdruklik belowe.
 - 12:8 | "die Naam van die HERE aangeroep" (*qara beshem YHWH*) — soos 4:26; kan ook "die Naam van die HERE uitgeroep/verkondig" beteken. "Bet-El" (*Beit-El*, "huis van God") — die naam wat Jakob later aan die plek gee (28:19). "Ai" (*ha-Ai*, lett. "die puinhoop"). "in die weste" — lett. "van die see af" (*miyyam*).
@@ -100,10 +100,10 @@
 
 **Verse 5 — *ha-nefesh asher asu* (opgelos by hersiening 2026-12-20).** Twee glossariumkwessies:
 - *nefesh* (kollektief, persone) → **"die mense"**. Nie een van die gevestigde vorme ("lewende wese" / "lewe" / "siel") pas nie: "lewende wesens" laat aan diere dink. Nuwe konteksreël vir *nephesh* in `GLOSSARY.md`.
-- *asah* → **"verwerf"** wyk af van die vaste *asah* → "maak". "die mense wat hulle in Charan gemaak het" sou in Afrikaans "geskep/verwek" beteken, nie "verwerf" nie. Nuwe konteksreël: *asah* in die sin van verkryging → "verwerf". In v.2 bly *asah* → "maak" ("'n groot nasie maak").
+- *asah* → **"verwerf"** wyk af van die vaste *asah* → "maak". "die mense wat hulle in Haran gemaak het" sou in Afrikaans "geskep/verwek" beteken, nie "verwerf" nie. Nuwe konteksreël: *asah* in die sin van verkryging → "verwerf". In v.2 bly *asah* → "maak" ("'n groot nasie maak").
 *rekhush … rakhashu* → "besittings … bymekaargemaak" (die stamherhaling gevoetnoot).
 
-**Verse 5 — die 11:31-eggo.** *lalekhet artsah kena'an* → "om na die land Kanaän te gaan", woord vir woord soos 11:31. *vayyavo'u artsah kena'an* → "in die land Kanaän aangekom". Terag het net "tot by Charan gekom" (*vayyavo'u ad-Charan*). Voetnoot.
+**Verse 5 — die 11:31-eggo.** *lalekhet artsah kena'an* → "om na die land Kanaän te gaan", woord vir woord soos 11:31. *vayyavo'u artsah kena'an* → "in die land Kanaän aangekom". Terag het net "tot by Haran gekom" (*vayyavo'u ad-Charan*). Voetnoot.
 
 **Verse 6 — *ha-Kena'ani*.** Enkelvoud-kollektief met lidwoord → **"die Kanaäniete"** (meervoud), volgens die vaste weergawe van dieselfde vorm in 10:18–19. *elon* → "eikeboom" (alternatief: "terpentynboom"); *Moreh* → "More". *Shekhem* → **"Sigem"** (gevestigde vorm).
 
@@ -127,7 +127,7 @@
 
 **Verses 18–20.** *ma-zot asita li* → "Wat het jy my aangedoen?" (vgl. 3:13). *higgadta* → "vertel" ("meegedeel" klink te amptelik). *ve'attah* → "En nou" (letterliker as "Nou dan"). *vayetsav alav* → "het oor hom bevel gegee"; *vayshallechu* → "weggestuur" (piel *shalach*, Eksodus-eggo, voetnoot).
 
-**Proper-name renderings.** *Reeds geregistreer:* Abram, Sarai, Lot, Charan, Kanaän, Kanaäniete, Egipte. *Nuut:* **Sigem** (*Shekhem*), **More** (*Moreh*), **Bet-El** (*Beit-El*), **Ai** (*ha-Ai*), **Negev** (*Negev*), **Farao** (*Par'oh*, titel), **Egiptenare** (*Mitsrim*).
+**Proper-name renderings.** *Reeds geregistreer:* Abram, Sarai, Lot, Haran (stad), Kanaän, Kanaäniete, Egipte. *Nuut:* **Sigem** (*Shekhem*), **More** (*Moreh*), **Bet-El** (*Beit-El*), **Ai** (*ha-Ai*), **Negev** (*Negev*), **Farao** (*Par'oh*, titel), **Egiptenare** (*Mitsrim*).
 
 ---
 
